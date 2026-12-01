@@ -1,16 +1,16 @@
-PN,42600
-SC,0000
+PN,42601
+SC,0001
 CT,3,C
-PS,8008
-OL,0,        ECIMSBWebfax 1   F426A1796128008
+PS,c008
+OL,0,        ECIMSBWebfax 1   F426A1796129769
 OL,1,W5j 5Qwsj#%7k"k#j  w{j#57i
 OL,2,W//%*// //%Q,.*,%-. * *,$%** %-& (,,,,,,
-OL,3,GNEWSAOne taken to hospital after
-OL,4,Aexplosion at flats in Fife
+OL,3,GNEWSAFlats evacuated and roads closed
+OL,4,Aafter explosion in Fife
 OL,5,
-OL,6,FOne person has been taken to hospital
-OL,7,Fafter an explosion at a block of flats
-OL,8,Fin Fife.
+OL,6,FA block of flats has been evacuated and
+OL,7,Fone person taken to hospital after an
+OL,8,Fexplosion in a Fife home.
 OL,10,FFire crews were called to the
 OL,11,Ftwo-storey building on Burnside Terrace
 OL,12,Fin Cowdenbeath at about 06:56.
@@ -18,10 +18,24 @@ OL,14,FFour fire engines and specialist teams
 OL,15,Fattended the scene and a casualty was
 OL,16,Ftaken by ambulance to hospital. Crews
 OL,17,Fand police remain at the site.
-OL,19,FA spokesperson for the Scottish Fire
-OL,20,Fand Rescue Service (SFRS) said
-OL,21,Fneighbours should keep their windows
-OL,22,Fclosed due to smoke.
-OL,23,APub: 01-DecQppppppppppppppppppppppppppp
+OL,23,APub: 01-DecQppppppppppppppppppppppG1/2
+OL,24,ANext PageB  Scot NewsC Reg TVF  Weather
+FL,427,420,260,160,0,100
+PN,42602
+SC,0002
+CT,3,C
+PS,c008
+OL,0,        ECIMSBWebfax 1   F426A1796129769
+OL,1,W5j 5Qwsj#%7k"k#j  w{j#57i
+OL,2,W//%*// //%Q,.*,%-. * *,$%** %-& (,,,,,,
+OL,3,GNEWSAFlats evacuated and roads closed
+OL,4,Aafter explosion in Fife
+OL,5,
+OL,6,FSurrounding roads in the area have also
+OL,7,Fbeen closed. A spokesperson for the
+OL,8,FScottish Fire and Rescue Service (SFRS)
+OL,9,Fsaid neighbours should keep their
+OL,10,Fwindows and doors closed due to smoke.
+OL,23,APub: 01-DecQppppppppppppppppppppppG2/2
 OL,24,ANext PageB  Scot NewsC Reg TVF  Weather
 FL,427,420,260,160,0,100
