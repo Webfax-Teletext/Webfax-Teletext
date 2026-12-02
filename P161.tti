@@ -1,28 +1,44 @@
-PN,16100
-SC,0000
+PN,16101
+SC,0001
 CT,20,T
-PS,8008
-OL,0,        ECIMSBWebfax 1   F161A1796147279
-OL,1,Wj5hw1~{4k7juhw1{$
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1796186860
+OL,1,Wj5hw1~{4k7juhw1{$             G1/2
 OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
 OL,3,GUK weather for today and tomorrow
 OL,4,
-OL,5,CThis Evening and Tonight:FIt will be
-OL,6,Fbreezy and mild in the south, with
-OL,7,Frain through much of England and
-OL,8,FWales, some heavy, but drier in the
-OL,9,Fsoutheast. To the northwest, clear
-OL,10,Fspells developing and feeling chillier
-OL,11,Fthan Monday night with patchy
-OL,12,Fovernight frost.
+OL,5,CToday:FRain sweeps southeastwards
+OL,6,Fthrough today, with brighter
+OL,7,Fconditions following across much of
+OL,8,Fcentral England and Wales. Sunshine
+OL,9,Fpersists across the north, with a few
+OL,10,Fshowers in the northwest. Remaining
+OL,11,Fmild, wet and blustery across the far
+OL,12,Fsouth and east.
 OL,13,
-OL,14,CWednesday:FHeavy rain and low cloud
-OL,15,Fbecomes more focused on the southeast
-OL,16,Fthrough Wednesday where it remains
-OL,17,Fmild. Plenty of sunshine elsewhere
-OL,18,Fwith near-average daytime
-OL,19,Ftemperatures, but becoming frosty
-OL,20,Fovernight.
+OL,14,CTonight:FA chilly night to come for
+OL,15,Fmany, with frost and fog patches
+OL,16,Fdeveloping under clear skies and light
+OL,17,Fwinds. Cloud and rain lingers across
+OL,18,Fthe far south, remaining milder here.
+OL,23,QppppppppppppppppppppGSource: Met Office
+OL,24,ANext Page  BWeather  CReg News  FReg TV
+FL,162,160,301,260,100,100
+PN,16102
+SC,0002
+CT,20,T
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1796186860
+OL,1,Wj5hw1~{4k7juhw1{$             G2/2
+OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
+OL,3,GUK weather for today and tomorrow
+OL,4,
+OL,5,CThursday:FA bright but frosty start
+OL,6,Facross the North, with any fog patches
+OL,7,Fsoon clearing to leave sunny spells.
+OL,8,FFurther south, it will be murkier with
+OL,9,Foutbreaks of drizzle, feeling
+OL,10,Funpleasant.
 OL,23,QppppppppppppppppppppGSource: Met Office
 OL,24,ANext Page  BWeather  CReg News  FReg TV
 FL,162,160,301,260,100,100
