@@ -2,7 +2,7 @@ PN,11901
 SC,0001
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W|4|h4|||h||4|||h||4|4|
 OL,2,W5j5u3jz%u3jz5ou?C        Teletext
 OL,3,W5j57qjk47!jk5~7}C      on the web
@@ -24,28 +24,28 @@ PN,11902
 SC,0002
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,GUK AND WORLDAfrom BBC News
-OL,5,G302FDuke and Duchess of Sussex denied
-OL,6,Fextra police protectionA02-Dec
-OL,7,G
-OL,8,G303FPetrol prices fall 16p in November
-OL,9,Fin biggest monthly drop on record
-OL,10,A03-Dec
+OL,5,G302FNo 10 says 'we have some of the
+OL,6,Fstrongest defences in the world' after
+OL,7,FAI encryption warningA03-Dec
+OL,8,G
+OL,9,G303FDuke and Duchess of Sussex denied
+OL,10,Fextra police protectionA02-Dec
 OL,11,G
-OL,12,G304FEarly flu surge sees record number
-OL,13,Fof patients in hospital for this time
-OL,14,Fof yearA03-Dec
+OL,12,G304FPetrol prices fall 16p in November
+OL,13,Fin biggest monthly drop on record
+OL,14,A03-Dec
 OL,15,G
-OL,16,G305FVictim says rapist's unpaid work
-OL,17,Fsentence sends 'dangerous message'
-OL,18,A03-Dec
+OL,16,G305FEarly flu surge sees record number
+OL,17,Fof patients in hospital for this time
+OL,18,Fof yearA03-Dec
 OL,19,G
-OL,20,G306FParents of baby who died in nursery
-OL,21,Fsay CCTV pilot is 'leap forward'A02-Dec
-OL,22,G
+OL,20,F
+OL,21,F
+OL,22,F
 OL,23,QppppppppppppppppppppppppppppppppppG2/39
 OL,24,AFirst NewsB Reg NewsCNat TVF Clean Feed
 FL,302,301,200,140,0,100
@@ -53,7 +53,51 @@ PN,11903
 SC,0003
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
+OL,1,W5j 5Q7kjs15j 5ws
+OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
+OL,3,ANo 10 says 'we have some of the
+OL,4,Astrongest defences in the world' after
+OL,5,AAI encryption warning
+OL,6,
+OL,7,FDowning Street says the UK has "some of
+OL,8,Fthe strongest defences in the world"
+OL,9,Fafter major tech companies issued a
+OL,10,Fwarning about AI threats to encryption
+OL,11,Fsystems
+OL,13,FFirms including OpenAI, Anthropic,
+OL,14,FMicrosoft and Google say organisations
+OL,15,Fshould update their security systems
+OL,16,F"as soon as possible" - that came after
+OL,17,Fa separate warning from the US National
+OL,18,FSecurity Agency
+OL,23,APub: 03-DecQppppppppppppppppppppppG3/39
+OL,24,ANext PageB Nat NewsC Nat TVF Clean Feed
+FL,303,300,200,140,0,100
+PN,11904
+SC,0004
+CT,25,T
+PS,c000
+OL,0,        ECIMSBWebfax 1   F119A1796302628
+OL,1,W5j 5Q7kjs15j 5ws
+OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
+OL,3,ANo 10 says 'we have some of the
+OL,4,Astrongest defences in the world' after
+OL,5,AAI encryption warning
+OL,6,
+OL,7,FNo 10 urges members of the public to
+OL,8,Fkeep their electronic devices "up to
+OL,9,Fdate" - but it stresses: "There's no
+OL,10,Fimminent risk. This isn't an attack. No
+OL,11,Fdata has been compromised"
+OL,23,APub: 03-DecQppppppppppppppppppppppG4/39
+OL,24,ANext PageB Nat NewsC Nat TVF Clean Feed
+FL,303,300,200,140,0,100
+PN,11905
+SC,0005
+CT,25,T
+PS,c000
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,ADuke and Duchess of Sussex denied extra
@@ -62,25 +106,25 @@ OL,5,
 OL,6,FThe Duke and Duchess of Sussex have
 OL,7,Fbeen turned down for an increase in
 OL,8,Fpolice protection, the BBC understands.
-OL,10,FNow they are living in the UK, they
-OL,11,Fwill become part of the so-called Ravec
-OL,12,Fscheme - the Executive Committee for
-OL,13,Fthe Protection of Royalty and Public
-OL,14,FFigures - which decides security levels
-OL,15,Ffor royals and politicians.
+OL,10,FNow they are living in the UK, Prince
+OL,11,FHarry has become part of the so-called
+OL,12,FRavec scheme - the Executive Committee
+OL,13,Ffor the Protection of Royalty and
+OL,14,FPublic Figures - which decides security
+OL,15,Flevels for royals and politicians.
 OL,17,FBut it is understood the Sussexes are
 OL,18,Fnot going to receive any additional
 OL,19,Fpublicly funded security, after a
 OL,20,Fdecision that the current arrangement
 OL,21,Fis appropriate for their needs.
-OL,23,APub: 02-DecQppppppppppppppppppppppG3/39
+OL,23,APub: 02-DecQppppppppppppppppppppppG5/39
 OL,24,ANext PageB Nat NewsC Nat TVF Clean Feed
-FL,303,300,200,140,0,100
-PN,11904
-SC,0004
+FL,304,300,200,140,0,100
+PN,11906
+SC,0006
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,ADuke and Duchess of Sussex denied extra
@@ -90,14 +134,14 @@ OL,6,FA government spokeswoman said she could
 OL,7,Fnot comment on individual security
 OL,8,Fcases, but arrangements were "rigorous
 OL,9,Fand proportionate".
-OL,23,APub: 02-DecQppppppppppppppppppppppG4/39
+OL,23,APub: 02-DecQppppppppppppppppppppppG6/39
 OL,24,ANext PageB Nat NewsC Nat TVF Clean Feed
-FL,303,300,200,140,0,100
-PN,11905
-SC,0005
+FL,304,300,200,140,0,100
+PN,11907
+SC,0007
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,APetrol prices fall 16p in November in
@@ -115,14 +159,14 @@ OL,16,FIt is the largest monthly decrease
 OL,17,Fsince the RAC's records began in 2000,
 OL,18,Falthough the figures are not adjusted
 OL,19,Ffor inflation.
-OL,23,APub: 03-DecQppppppppppppppppppppppG5/39
+OL,23,APub: 03-DecQppppppppppppppppppppppG7/39
 OL,24,ANext PageB Nat NewsC Nat TVF Clean Feed
-FL,304,300,200,140,0,100
-PN,11906
-SC,0006
+FL,305,300,200,140,0,100
+PN,11908
+SC,0008
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,APetrol prices fall 16p in November in
@@ -133,54 +177,6 @@ OL,7,Fdiesel remain much more expensive than
 OL,8,Fthey were before the US-Israel conflict
 OL,9,Fwith Iran which broke out earlier this
 OL,10,Fyear, sending prices spiralling.
-OL,23,APub: 03-DecQppppppppppppppppppppppG6/39
-OL,24,ANext PageB Nat NewsC Nat TVF Clean Feed
-FL,304,300,200,140,0,100
-PN,11907
-SC,0007
-CT,25,T
-PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
-OL,1,W5j 5Q7kjs15j 5ws
-OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
-OL,3,AEarly flu surge sees record number of
-OL,4,Apatients in hospital for this time of
-OL,5,Ayear
-OL,6,
-OL,7,FThe number of patients in hospital with
-OL,8,Fflu is it at its highest level for this
-OL,9,Ftime of year since records began in
-OL,10,F2021, figures released by NHS England
-OL,11,Fshow.
-OL,13,FOn average, just over 3,800 flu
-OL,14,Fpatients were taking up a hospital bed
-OL,15,Fevery night last week, more than double
-OL,16,Fthe 1,800 recorded in the same period
-OL,17,Flast year.
-OL,23,APub: 03-DecQppppppppppppppppppppppG7/39
-OL,24,ANext PageB Nat NewsC Nat TVF Clean Feed
-FL,305,300,200,140,0,100
-PN,11908
-SC,0008
-CT,25,T
-PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
-OL,1,W5j 5Q7kjs15j 5ws
-OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
-OL,3,AEarly flu surge sees record number of
-OL,4,Apatients in hospital for this time of
-OL,5,Ayear
-OL,6,
-OL,7,FHealth Secretary Yvette Cooper said flu
-OL,8,Fhad "hit early and harder this year"
-OL,9,Fand urged people to get vaccinated,
-OL,10,Fparticularly those with underlying
-OL,11,Fhealth conditions who could become
-OL,12,Fseriously ill if they catch the virus.
-OL,14,FSeparate data for Scotland also
-OL,15,Fsuggests flu cases are continuing to
-OL,16,Frise sharply, particularly in
-OL,17,Fschool-age children.
 OL,23,APub: 03-DecQppppppppppppppppppppppG8/39
 OL,24,ANext PageB Nat NewsC Nat TVF Clean Feed
 FL,305,300,200,140,0,100
@@ -188,7 +184,7 @@ PN,11909
 SC,0009
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,ARecord-breaking El Nino pushes global
@@ -216,7 +212,7 @@ PN,11910
 SC,0010
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,ARecord-breaking El Nino pushes global
@@ -234,7 +230,7 @@ PN,11911
 SC,0011
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,ARussia strikes shopping centre as wave
@@ -257,7 +253,7 @@ PN,11912
 SC,0012
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,ARussia strikes shopping centre as wave
@@ -281,7 +277,7 @@ PN,11913
 SC,0013
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,ASuspected China spy Alice Huang asked
@@ -308,7 +304,7 @@ PN,11914
 SC,0014
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,ASuspected China spy Alice Huang asked
@@ -328,7 +324,7 @@ PN,11915
 SC,0015
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Q5 7575747575x0w1w1 w17571
 OL,2,W//%*// //%Q-$-%%%-!-%%%" ,%-$ -$%%-% ,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -344,8 +340,8 @@ OL,13,G
 OL,14,G324FMore beds as long-term rough
 OL,15,Fsleeping risesA03-Dec
 OL,16,G
-OL,17,G325FMicrosoft to relocate to King's
-OL,18,FCross in 2028A03-Dec
+OL,17,G325FThames Water seeks rescue as debt
+OL,18,Fnears #20bnA03-Dec
 OL,19,G
 OL,20,G326FSEND parents accuse minister of
 OL,21,F'false assurances'A03-Dec
@@ -357,7 +353,7 @@ PN,11916
 SC,0016
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Qws js17kjc15 js57kj#4
 OL,2,W//%*// //%Q,. *,$%**,%-,* %%**,! ,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -373,11 +369,11 @@ OL,13,G
 OL,14,G334FPrison site housing plan turned
 OL,15,FdownA03-Dec
 OL,16,G
-OL,17,G335FContainers partly unsecured before
-OL,18,F16 lost at seaA03-Dec
+OL,17,G335FFour charged over Halloween party
+OL,18,FstabbingsA03-Dec
 OL,19,G
-OL,20,G336F'It's a year since I last heard
-OL,21,FHenry's voice'A03-Dec
+OL,20,G336FContainers partly unsecured before
+OL,21,F16 lost at seaA03-Dec
 OL,22,G
 OL,23,QpppppppppppppppppppppppppppppppppG16/39
 OL,24,ANext PageB Reg NewsC Nat TVF Clean Feed
@@ -386,7 +382,7 @@ PN,11917
 SC,0017
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Q555pjsjjj js17kjc15 js57kj#4
 OL,2,W//%*// //%Q--% (.*.. *,$%**,%-,* %%**,!
 OL,3,GMAIN STORIESAfrom BBC News
@@ -402,11 +398,11 @@ OL,13,G
 OL,14,G344FThieves rip out cash machine in
 OL,15,FCo-op ram-raidA03-Dec
 OL,16,G
-OL,17,G345FDevon and Cornwall to form joint
-OL,18,Fplanning areaA03-Dec
+OL,17,G345FBlur's Damon Albarn faces ban for
+OL,18,Fspeeding at 95mphA03-Dec
 OL,19,G
-OL,20,G346FParents' dismay as children miss
-OL,21,Fout on SEN placesA03-Dec
+OL,20,G346FDevon and Cornwall to form joint
+OL,21,Fplanning areaA03-Dec
 OL,22,G
 OL,23,QpppppppppppppppppppppppppppppppppG17/39
 OL,24,ANext PageB Reg NewsC Nat TVF Clean Feed
@@ -415,7 +411,7 @@ PN,11918
 SC,0018
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Q7+ js17kjc15 js57kj#4
 OL,2,W//%*// //%Q-. *,$%**,%-,* %%**,! ,$A(W)
 OL,3,GMAIN STORIESAfrom BBC News
@@ -444,7 +440,7 @@ PN,11919
 SC,0019
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Q7+ js17kjc15 js57kj#4
 OL,2,W//%*// //%Q-. *,$%**,%-,* %%**,! ,$A(E)
 OL,3,GMAIN STORIESAfrom BBC News
@@ -454,14 +450,14 @@ OL,7,G
 OL,8,G362FInquest into Maddy Cusack's death
 OL,9,Ffaces further delayA03-Dec
 OL,10,G
-OL,11,G363FWarning to drivers after car
-OL,12,Fcrashes into wallA03-Dec
+OL,11,G363FWatchdog orders force investigation
+OL,12,Fafter deathA03-Dec
 OL,13,G
-OL,14,G364FHomes plan for former rugby site
-OL,15,Fset for approvalA03-Dec
+OL,14,G364FWarning to drivers after car
+OL,15,Fcrashes into wallA03-Dec
 OL,16,G
-OL,17,G365FReform holds on to council after
-OL,18,Fleadership challengeA02-Dec
+OL,17,G365FHomes plan for former rugby site
+OL,18,Fset for approvalA03-Dec
 OL,19,G
 OL,20,G366FPlans to house asylum seekers in
 OL,21,Ftown centreA03-Dec
@@ -473,15 +469,15 @@ PN,11920
 SC,0020
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Qws js17kjc15 js57kj#4
 OL,2,W//%*// //%Q-, *,$%**,%-,* %%**,! ,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
-OL,5,G371FHospital flu jab plea as admissions
-OL,6,Fdouble in a weekA03-Dec
+OL,5,G371FMan eliminated from petrol attack
+OL,6,Fmurder inquiryA03-Dec
 OL,7,G
-OL,8,G372FElstree Studios' concern over flats
-OL,9,FdevelopmentA03-Dec
+OL,8,G372FHospital flu jab plea as admissions
+OL,9,Fdouble in a weekA03-Dec
 OL,10,G
 OL,11,G373FFrying pan hero: 'I decided to
 OL,12,Fstand and fight'A03-Dec
@@ -502,7 +498,7 @@ PN,11921
 SC,0021
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Quzj#5w;jp%p05 jj#57+
 OL,2,W//%*// //%Q,.*,%%** %  -,** %-. (,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -521,8 +517,8 @@ OL,16,G
 OL,17,G385FCrematorium gave strangers' ashes
 OL,18,Fto grieving familyA03-Dec
 OL,19,G
-OL,20,G386FMental health text service launches
-OL,21,A03-Dec
+OL,20,G386FMan in court over police officer
+OL,21,FstabbingA03-Dec
 OL,22,G
 OL,23,QpppppppppppppppppppppppppppppppppG21/39
 OL,24,ANext PageB Reg NewsC Nat TVF Clean Feed
@@ -531,7 +527,7 @@ PN,11922
 SC,0022
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Q7kjs1 wsj#57sj  w{j#57i
 OL,2,W//%*// //%Q%**,$ -,* %-.*,$%** %-& (,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -560,7 +556,7 @@ PN,11923
 SC,0023
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Q7kj 5j js17kjc15 js57kj#4
 OL,2,W//%*// //%Q%**,-. *,$%**,%-,* %%**,! ,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -589,7 +585,7 @@ PN,11924
 SC,0024
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Q7k jjs%wsj  w{j#57i
 OL,2,W//%*// //%Q%* ** %-,*,$%** %-& (,,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -599,12 +595,12 @@ OL,7,G
 OL,8,G412FNurses begin industrial action over
 OL,9,FpayA03-Dec
 OL,10,G
-OL,11,G413FMeet the people working to save
-OL,12,FNI's coastline from climate change
-OL,13,A03-Dec
-OL,14,G
-OL,15,G414F'Dismal' Christmas tree to be
-OL,16,Fimproved after backlashA03-Dec
+OL,11,G413F'Dismal' Christmas tree to be
+OL,12,Fimproved after backlashA03-Dec
+OL,13,G
+OL,14,G414FMeet the people working to save
+OL,15,FNI's coastline from climate change
+OL,16,A03-Dec
 OL,17,G
 OL,18,G415FMum of boy with PTSD calls for
 OL,19,Fsupport as report finds out-of-school
@@ -618,27 +614,27 @@ PN,11925
 SC,0025
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Qwsj#%7k"k#j  w{j#57i
 OL,2,W//%*// //%Q,.*,%-. * *,$%** %-& (,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
 OL,5,G421FHealth board reintroduces mandatory
 OL,6,Fface masks as flu cases riseA03-Dec
 OL,7,G
-OL,8,G422FFive things that could shape this
-OL,9,Fyear's Scottish BudgetA02-Dec
+OL,8,G422FScottish Budget build-up ahead of
+OL,9,FFirst Minister's QuestionsA03-Dec
 OL,10,G
-OL,11,G423FI did not brief Sturgeon on NHS
-OL,12,FGrampian avoidable deaths - Yousaf
-OL,13,A03-Dec
-OL,14,G
-OL,15,G424F'I'm on a low income - this
-OL,16,Feconomy's like a bin fire'A02-Dec
+OL,11,G423FFive things that could shape this
+OL,12,Fyear's Scottish BudgetA02-Dec
+OL,13,G
+OL,14,G424FI did not brief Sturgeon on NHS
+OL,15,FGrampian avoidable deaths - Yousaf
+OL,16,A03-Dec
 OL,17,G
-OL,18,G425FGPs forced to see fewer patients
-OL,19,Fdue to problems with new IT system
-OL,20,A02-Dec
-OL,21,G
+OL,18,G425F'I'm on a low income - this
+OL,19,Feconomy's like a bin fire'A02-Dec
+OL,20,G
+OL,21,F
 OL,22,F
 OL,23,QpppppppppppppppppppppppppppppppppG25/39
 OL,24,ANext PageB Reg NewsC Nat TVF Clean Feed
@@ -647,7 +643,7 @@ PN,11926
 SC,0026
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Q5j 5w{j  wsjs1
 OL,2,W//%*// //%Q-.,%%**,$-,(,% ,,,,,,,,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -676,7 +672,7 @@ PN,11927
 SC,0027
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Q7+jp5w{j#57kjs15  jjs1
 OL,2,W//%*// //%Q-.* %%** %%**,$-, *(,% ,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -705,7 +701,7 @@ PN,11928
 SC,0028
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,W5j 5Q5wsj  ws jkjs j#7kjs57k
 OL,2,W//%*// //%Q%,.*,$-, *.*  * %** %%* (,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -734,7 +730,7 @@ PN,11929
 SC,0029
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,V7c#####5Ww;js%7+ j#57kjs1
 OL,2,V5!     5W-.*,%-. *,%%**,$V,,,,,$ LONDON
 OL,3,Vupppppp5CThursday
@@ -762,7 +758,7 @@ PN,11930
 SC,0030
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,V7c#####5Ww;js%7+ "k#j 5jj#5
 OL,2,V5!     5W-.*,%-.  * *,-.*,%V,,,,,,,,,,,
 OL,3,Vupppppp5CThursday
@@ -789,7 +785,7 @@ PN,11931
 SC,0031
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,V7c#####5W5#7!5j "5
 OL,2,V5!     5W% % )&  %V,,,,,,,,,,,,$FLONDON
 OL,3,Vupppppp5CThursday
@@ -815,7 +811,7 @@ PN,11932
 SC,0032
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,V7c#####5W7+jp5w{j#57kjs15  jp4
 OL,2,V5!     5W-.* %%** %%**,$-,   %V,,,,,,,,
 OL,3,Vupppppp5CThursday
@@ -840,7 +836,7 @@ PN,11933
 SC,0033
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,V7c#####5Wg3
 OL,2,V5!     5W,&V(,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,3,Vupppppp5CThursday
@@ -864,7 +860,7 @@ PN,11934
 SC,0034
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,V7c#####5W#7!w{j  u:jj#57c js557+js1
 OL,2,V5!     5W % %**,$%*** %-. *  %-.(,%V,,,
 OL,3,Vupppppp5CThursday
@@ -891,7 +887,7 @@ PN,11935
 SC,0035
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,V7c#####5Ww;js15j 557kj#4 #7!5j
 OL,2,V5!     5W%**,$-.,%%%**,!  % )&V(,,,,,,,
 OL,3,Vupppppp5CThursday
@@ -919,7 +915,7 @@ PN,11936
 SC,0036
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,V7c#####5Ww;"k#js1 7kj#5ws
 OL,2,V5!     5W%* * *,$ -.* %-,V(,,,,,,,,,,,,
 OL,3,Vupppppp5CThursday
@@ -943,7 +939,7 @@ PN,11937
 SC,0037
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,V7c#####5Ww;"k#js1 s{
 OL,2,V5!     5W%* * *,$ -,V(,,,,,,,,,,,,,,,,,
 OL,3,Vupppppp5CThursday
@@ -968,7 +964,7 @@ PN,11938
 SC,0038
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,V7c#####5W#7!7c jp4
 OL,2,V5!     5W % -.   %V,,,,,,,,,,,,,,,,,,,,
 OL,3,Vupppppp5CThursday
@@ -993,7 +989,7 @@ PN,11939
 SC,0039
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1796302159
+OL,0,        ECIMSBWebfax 1   F119A1796302628
 OL,1,V7c#####5W5jj#7k j#57kjs1
 OL,2,V5!     5W)&* %* *,%%**,$V,,,,,,,,,,,,,,
 OL,3,Vupppppp5CThursday
