@@ -1,27 +1,44 @@
-PN,16100
-SC,0000
+PN,16101
+SC,0001
 CT,20,T
-PS,8008
-OL,0,        ECIMSBWebfax 1   F161A1796407007
-OL,1,Wj5hw1~{4k7juhw1{$
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1796451633
+OL,1,Wj5hw1~{4k7juhw1{$             G1/2
 OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
 OL,3,GUK weather for today and tomorrow
 OL,4,
-OL,5,CThis Evening and Tonight:FIt will be a
-OL,6,Frather murky picture tonight, with low
-OL,7,Fcloud, mist and patchy drizzle, with
-OL,8,Fperhaps the odd clear spell. Cold in
-OL,9,Fnortheast Scotland this evening,
-OL,10,Fotherwise mostly frost-free. Turning
-OL,11,Fwetter and windier in Scotland and
-OL,12,FNorthern Ireland later
+OL,5,CToday:FRain spread southeast, reaching
+OL,6,Fnorthern England and north Wales
+OL,7,Fduring the afternoon. Brighter
+OL,8,Fconditions follow in the north with
+OL,9,Fscattered showers in far northern
+OL,10,FScotland. Elsewhere, mostly cloudy
+OL,11,Fwith patchy rain and drizzle.
+OL,12,FGenerally mild, breezy in the north.
 OL,13,
-OL,14,CSaturday:FThe band of rain sweeps
-OL,15,Fthrough northern areas, but sunny
-OL,16,Fspells follow. Further south,
-OL,17,Fgloomier, with more low cloud and mist
-OL,18,Fwith patchy rain. Feeling chilly under
-OL,19,Fthe murk.
+OL,14,CTonight:FCloud and rain linger across
+OL,15,Fparts of the UK. Frost and patchy fog
+OL,16,Fdevelop in clearer northern areas,
+OL,17,Fwhile central and southern regions
+OL,18,Fstay largely cloudy and mild.
+OL,23,QppppppppppppppppppppGSource: Met Office
+OL,24,ANext Page  BWeather  CReg News  FReg TV
+FL,162,160,301,260,100,100
+PN,16102
+SC,0002
+CT,20,T
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1796451633
+OL,1,Wj5hw1~{4k7juhw1{$             G2/2
+OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
+OL,3,GUK weather for today and tomorrow
+OL,4,
+OL,5,CSunday:FA frosty start in the north
+OL,6,Fwith sunshine, except where freezing
+OL,7,Ffog lingers. Cloudier but milder in
+OL,8,Fthe south, mostly dry with occasional
+OL,9,Fdrizzle. Rain reaches the northwest
+OL,10,Flater.
 OL,23,QppppppppppppppppppppGSource: Met Office
 OL,24,ANext Page  BWeather  CReg News  FReg TV
 FL,162,160,301,260,100,100
