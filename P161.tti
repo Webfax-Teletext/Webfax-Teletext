@@ -1,27 +1,45 @@
-PN,16100
-SC,0000
+PN,16101
+SC,0001
 CT,20,T
-PS,8008
-OL,0,        ECIMSBWebfax 1   F161A1796494738
-OL,1,Wj5hw1~{4k7juhw1{$
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1796539721
+OL,1,Wj5hw1~{4k7juhw1{$             G1/2
 OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
 OL,3,GUK weather for today and tomorrow
 OL,4,
-OL,5,CThis Evening and Tonight:FIn the
-OL,6,Fnorth, largely clear with overnight
-OL,7,Ffrost and patchy fog. Further south,
-OL,8,Fmurkier, with low cloud and mist, with
-OL,9,Fperhaps the odd clear spell at times.
-OL,10,FFeeling chilly underneath clear skies,
-OL,11,Fbut temperatures holding up more under
-OL,12,Fthe cloud.
+OL,5,CToday:FDry and sunny at first in the
+OL,6,Fnorth, after fog lifts. Cloud thickens
+OL,7,Facross central areas with rain and
+OL,8,Fdrizzle spreading north into Northern
+OL,9,FIreland and Scotland, becoming
+OL,10,Fpersistent and locally heavy. Mostly
+OL,11,Fcloudy further south with patchy
+OL,12,Fdrizzle.
 OL,13,
-OL,14,CSunday:FA gloomy day for most, with
-OL,15,Flow cloud and drizzle spreading
-OL,16,Fthrough England and Wales, while
-OL,17,Fpersistent rain with some breeziness
-OL,18,Farrives in the northwest. Slightly
-OL,19,Fchillier than Saturday.
+OL,14,CTonight:FCloud and rain across
+OL,15,FNorthern Ireland and Scotland move
+OL,16,Fnortheast in breezy conditions.
+OL,17,FElsewhere, mostly cloudy with fog and
+OL,18,Fmurk developing where skies clear,
+OL,19,Fespecially in eastern England. Mild.
+OL,23,QppppppppppppppppppppGSource: Met Office
+OL,24,ANext Page  BWeather  CReg News  FReg TV
+FL,162,160,301,260,100,100
+PN,16102
+SC,0002
+CT,20,T
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1796539721
+OL,1,Wj5hw1~{4k7juhw1{$             G2/2
+OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
+OL,3,GUK weather for today and tomorrow
+OL,4,
+OL,5,CMonday:FCloudy with rain across
+OL,6,Fnorthern and western Scotland, with
+OL,7,Fpatchy rain elsewhere in the north.
+OL,8,FLow cloud, mist and drizzle further
+OL,9,Fsouth. Coastal showers possible in the
+OL,10,Fsoutheast. Average temperatures.
 OL,23,QppppppppppppppppppppGSource: Met Office
 OL,24,ANext Page  BWeather  CReg News  FReg TV
 FL,162,160,301,260,100,100
