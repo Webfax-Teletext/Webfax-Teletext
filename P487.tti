@@ -2,10 +2,10 @@ PN,48701
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 1   F487A1796734183
+OL,0,        ECIMSBWebfax 1   F487A1796797265
 OL,1,V7c#####5Ww;"k#js1 7kjs15j 5ws
 OL,2,V5!     5W%* * *,$ %**,$-.,%,.V(,,,,,,,,
-OL,3,Vupppppp5CWednesday
+OL,3,Vupppppp5CThursday
 OL,5,G0600 EuroNews
 OL,6,G0700 Morning Ireland
 OL,7,     FLive news, sports, weather and
@@ -31,10 +31,10 @@ PN,48702
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 1   F487A1796734183
+OL,0,        ECIMSBWebfax 1   F487A1796797265
 OL,1,V7c#####5Ww;"k#js1 7kjs15j 5ws
 OL,2,V5!     5W%* * *,$ %**,$-.,%,.V(,,,,,,,,
-OL,3,Vupppppp5CWednesday
+OL,3,Vupppppp5CThursday
 OL,5,G1500 Latest News and Weather
 OL,6,G1620 news2day
 OL,7,     FDomestic and international news
@@ -48,7 +48,9 @@ OL,14,G1801 RTE News: Six One
 OL,15,G1900 Latest News and Weather
 OL,16,G2030 Nuacht RTE
 OL,17,G2100 RTE News: Nine O'Clock
-OL,18,G2130 Latest News and Weather
+OL,18,G2135 Prime Time
+OL,19,     FAn in-depth analysis of current
+OL,20,     Fissues and topical reports.
 OL,23,VppppppppppppppppppppppppppppppppppG2/3
 OL,24,ANext Page  BNat TV CClean Feed  FReg TV
 FL,488,200,140,260,0,100
@@ -56,17 +58,20 @@ PN,48703
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 1   F487A1796734183
+OL,0,        ECIMSBWebfax 1   F487A1796797265
 OL,1,V7c#####5Ww;"k#js1 7kjs15j 5ws
 OL,2,V5!     5W%* * *,$ %**,$-.,%,.V(,,,,,,,,
-OL,3,Vupppppp5CWednesday
-OL,5,G2200 The Late Debate
+OL,3,Vupppppp5CThursday
+OL,5,G2210 The Late Debate
 OL,6,     FCormac O hEadhra brings you live
 OL,7,     Fdebate, in-depth interviews and
 OL,8,     Fanalysis of the political stories
 OL,9,     Fof the day.
-OL,10,G2300 Nuacht RTE
-OL,11,G2325 EuroNews
+OL,10,G2300 Prime Time
+OL,11,     FAn in-depth analysis of current
+OL,12,     Fissues and topical reports.
+OL,13,G2335 Nuacht RTE
+OL,14,G0000 EuroNews
 OL,23,VppppppppppppppppppppppppppppppppppG3/3
 OL,24,ANext Page  BNat TV CClean Feed  FReg TV
 FL,488,200,140,260,0,100
