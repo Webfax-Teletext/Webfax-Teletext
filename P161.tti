@@ -1,25 +1,42 @@
-PN,16100
-SC,0000
+PN,16101
+SC,0001
 CT,20,T
-PS,8008
-OL,0,        ECIMSBWebfax 1   F161A1796925035
-OL,1,Wj5hw1~{4k7juhw1{$
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1796970063
+OL,1,Wj5hw1~{4k7juhw1{$             G1/2
 OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
 OL,3,GUK weather for today and tomorrow
 OL,4,
-OL,5,CThis Evening and Tonight:FShowers
-OL,6,Fdying out and skies clearing across
-OL,7,Fmost areas through the night, although
-OL,8,Fpatchy cloud lingering at coasts and
-OL,9,Facross some western regions. Turning
-OL,10,Fcold and frosty under clear skies in
-OL,11,Fthe north.
-OL,12,
-OL,13,CFriday:FDrier and much colder on
-OL,14,FFriday, although plenty of sunshine
-OL,15,Ffor most away from Northern Ireland,
-OL,16,FWales and southwest England where
-OL,17,Fcloud and isolated showers persist.
+OL,5,CToday:FA cold and frosty start in the
+OL,6,Fnorth and east with plenty of hazy
+OL,7,Fsunshine. Cloudier in Northern Ireland
+OL,8,Fwith patchy rain for the far southwest
+OL,9,Fof England. Milder here but elsewhere
+OL,10,Fa much colder day with light winds.
+OL,11,
+OL,12,CTonight:FDry this evening with clear
+OL,13,Fskies for many overnight, especially
+OL,14,Fin the east. Turning cloudier in the
+OL,15,Ffar northwest by dawn with outbreaks
+OL,16,Fof rain. Cold with a frost.
+OL,23,QppppppppppppppppppppGSource: Met Office
+OL,24,ANext Page  BWeather  CReg News  FReg TV
+FL,162,160,301,260,100,100
+PN,16102
+SC,0002
+CT,20,T
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1796970063
+OL,1,Wj5hw1~{4k7juhw1{$             G2/2
+OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
+OL,3,GUK weather for today and tomorrow
+OL,4,
+OL,5,CSaturday:FCold, bright and frosty
+OL,6,Fstart in the east. Cloud building
+OL,7,Facross the country with outbreaks of
+OL,8,Frain, heaviest and most persistent in
+OL,9,FScotland accompanied by stronger
+OL,10,Fwinds. Temperatures rising.
 OL,23,QppppppppppppppppppppGSource: Met Office
 OL,24,ANext Page  BWeather  CReg News  FReg TV
 FL,162,160,301,260,100,100
