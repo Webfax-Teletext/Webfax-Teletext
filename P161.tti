@@ -1,28 +1,45 @@
-PN,16100
-SC,0000
+PN,16101
+SC,0001
 CT,20,T
-PS,8008
-OL,0,        ECIMSBWebfax 1   F161A1797182747
-OL,1,Wj5hw1~{4k7juhw1{$
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1797227357
+OL,1,Wj5hw1~{4k7juhw1{$             G1/2
 OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
 OL,3,GUK weather for today and tomorrow
 OL,4,
-OL,5,CThis Evening and Tonight:FOutbreaks of
-OL,6,Frain will move eastwards across many
-OL,7,Fareas tonight, though staying mostly
-OL,8,Fdry with clear intervals across
-OL,9,Fsouthern England. Becoming
-OL,10,Fincreasingly breezy over night with
-OL,11,Flocal gales in the north. Feeling mild
-OL,12,Fwith temperatures rising through the
-OL,13,Fnight.
-OL,14,
-OL,15,CMonday:FWet and windy weather will
-OL,16,Fcontinue to affect many northern and
-OL,17,Fnorthwestern areas on Monday, with
-OL,18,Fheavy rain in places. Drier, though
-OL,19,Fbreezy elsewhere with bright spells.
-OL,20,FGenerally very mild.
+OL,5,CToday:FWet and windy weather will
+OL,6,Fcontinue to affect many northern and
+OL,7,Fnorthwestern areas on Monday, with
+OL,8,Fsome heavy outbreaks of rain
+OL,9,Fdeveloping in places. Drier, though
+OL,10,Fbreezy elsewhere with bright spells.
+OL,11,FGenerally very mild for the middle of
+OL,12,FDecember.
+OL,13,
+OL,14,CTonight:FRain edges southwards across
+OL,15,FEngland and Wales overnight, locally
+OL,16,Fheavy. Staying largely dry across the
+OL,17,Ffar south though, while Scotland and
+OL,18,FNorthern Ireland sees clearer skies
+OL,19,Fand showers. Very mild.
+OL,23,QppppppppppppppppppppGSource: Met Office
+OL,24,ANext Page  BWeather  CReg News  FReg TV
+FL,162,160,301,260,100,100
+PN,16102
+SC,0002
+CT,20,T
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1797227357
+OL,1,Wj5hw1~{4k7juhw1{$             G2/2
+OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
+OL,3,GUK weather for today and tomorrow
+OL,4,
+OL,5,CTuesday:FA cloudy morning across
+OL,6,FEngland and Wales on Tuesday with
+OL,7,Fpatchy rain, though brighter later.
+OL,8,FSunny spells and showers further
+OL,9,Fnorth, though rain feeding back into
+OL,10,Fthese parts by evening.
 OL,23,QppppppppppppppppppppGSource: Met Office
 OL,24,ANext Page  BWeather  CReg News  FReg TV
 FL,162,160,301,260,100,100
