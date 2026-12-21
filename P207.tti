@@ -1,15 +1,53 @@
-PN,20700
-SC,0000
+PN,20701
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 1   F207A1797830382
+PS,c008
+OL,0,        ECIMSBWebfax 1   F207A1797834063
 OL,1,V7c#####5Ww;js%7+ js5w{js%5
 OL,2,V5!     5W-.*,%-. *  %** %-,V(,,,,,,,,,,
-OL,3,Vupppppp5CSunday
-OL,5,G0505 Welsh First Minister's Questions
-OL,6,     FQuestions in the Senedd to Rhun ap
-OL,7,     FIorwerth, the first minister, on
-OL,8,     FTuesday 15 December.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,3,Vupppppp5CMonday
+OL,5,G0610 Westminster Hall
+OL,6,     FHouse of Commons proceedings in
+OL,7,     FWestminster Hall, from Thursday 17
+OL,8,     FDecember.
+OL,9,G0905 Welsh First Minister's Questions
+OL,10,     FQuestions in the Senedd to Rhun ap
+OL,11,     FIorwerth, the first minister, on
+OL,12,     FTuesday 15 December.
+OL,13,G1010 Scottish First Minister's
+OL,14,G     Questions
+OL,15,     FQuestions from backbench MSPs to
+OL,16,     FJohn Swinney, the first minister,
+OL,17,     Fon Tuesday 15 December.
+OL,18,G1045 Scottish First Minister's
+OL,19,G     Questions
+OL,20,     FQuestions from party leaders to
+OL,21,     FJohn Swinney, the first minister,
+OL,22,     Fon Thursday 17 December.
+OL,23,VppppppppppppppppppppppppppppppppppG1/2
+OL,24,ANext Page  BNat TV CClean Feed  FReg TV
+FL,208,200,140,260,0,100
+PN,20702
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 1   F207A1797834063
+OL,1,V7c#####5Ww;js%7+ js5w{js%5
+OL,2,V5!     5W-.*,%-. *  %** %-,V(,,,,,,,,,,
+OL,3,Vupppppp5CMonday
+OL,5,G1120 Prime Minister's Questions
+OL,6,     FQuestions to Louise Haigh, the
+OL,7,     Ffirst secretary of state, standing
+OL,8,     Fin for Andy Burnham.
+OL,9,G1200 Joins BBC News
+OL,10,     FBBC Parliament joins the BBC's
+OL,11,     Frolling news channel.
+OL,12,G1800 Joins BBC News
+OL,13,     FBBC Parliament joins the BBC's
+OL,14,     Frolling news channel.
+OL,15,G0000 Joins BBC News
+OL,16,     FBBC Parliament joins the BBC's
+OL,17,     Frolling news channel.
+OL,23,VppppppppppppppppppppppppppppppppppG2/2
 OL,24,ANext Page  BNat TV CClean Feed  FReg TV
 FL,208,200,140,260,0,100
