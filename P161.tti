@@ -1,26 +1,45 @@
-PN,16100
-SC,0000
+PN,16101
+SC,0001
 CT,20,T
-PS,8008
-OL,0,        ECIMSBWebfax 1   F161A1797960012
-OL,1,Wj5hw1~{4k7juhw1{$
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1798006842
+OL,1,Wj5hw1~{4k7juhw1{$             G1/2
 OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
 OL,3,GUK weather for today and tomorrow
 OL,4,
-OL,5,CThis Evening and Tonight:FA chilly
-OL,6,Fstart in the east, with clear spells
-OL,7,Fand a touch of frost, ahead of cloud
-OL,8,Fand rain spreading eastwards with
-OL,9,Fstrengthening winds. Blustery showers
-OL,10,Ffollow in the northwest. Temperatures
-OL,11,Frising through the night.
-OL,12,
-OL,13,CWednesday:FMostly dry with sunshine
-OL,14,Facross the south. Cloudier further
-OL,15,Fnorth with showers turning to rain
-OL,16,Fover western hills. Widely windy, with
-OL,17,Fgales over the Pennines and towards
-OL,18,Fcoasts. Feeling mild.
+OL,5,CToday:FA largely dry and bright day
+OL,6,Facross southern England and Wales,
+OL,7,Fwith sunny spells. Cloudier further
+OL,8,Fnorth with outbreaks of rain,
+OL,9,Fparticularly over western hills.
+OL,10,FBlustery showers in northern Scotland.
+OL,11,FWidely windy, with gales in the north.
+OL,12,FFeeling milder.
+OL,13,
+OL,14,CTonight:FBecoming increasingly mild
+OL,15,Fand windy overnight. Largely dry with
+OL,16,Fclear spells in the south and east,
+OL,17,Fbut cloudier further north and west
+OL,18,Fwith outbreaks of rain, particularly
+OL,19,Facross western Scotland.
+OL,23,QppppppppppppppppppppGSource: Met Office
+OL,24,ANext Page  BWeather  CReg News  FReg TV
+FL,162,160,301,260,100,100
+PN,16102
+SC,0002
+CT,20,T
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1798006842
+OL,1,Wj5hw1~{4k7juhw1{$             G2/2
+OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
+OL,3,GUK weather for today and tomorrow
+OL,4,
+OL,5,CThursday:FExceptionally mild and windy
+OL,6,Ffor many, with cloud and rain
+OL,7,Fspreading southeastwards, heaviest in
+OL,8,Fwestern Scotland. Drier and brighter
+OL,9,Ftowards the southeast. Gales possible
+OL,10,Ftowards northern coasts and hills.
 OL,23,QppppppppppppppppppppGSource: Met Office
 OL,24,ANext Page  BWeather  CReg News  FReg TV
 FL,162,160,301,260,100,100
