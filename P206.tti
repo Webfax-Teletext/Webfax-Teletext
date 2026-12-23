@@ -2,26 +2,27 @@ PN,20601
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 1   F206A1798055357
+OL,0,        ECIMSBWebfax 1   F206A1798057187
 OL,1,V7c#####5Ww;js%7+ j#5wsj 5jjs1
 OL,2,V5!     5W-.*,%-. * %-,*,-.(,%V,,,,,,,,,
 OL,3,Vupppppp5CWednesday
-OL,5,G1930 The World Today with Maryam
-OL,6,G     Moshiri
-OL,7,     FWatch the best of the BBC's
-OL,8,     Fjournalism from around the world.
-OL,9,G2000 The Context USA
+OL,5,G2000 The Context USA
+OL,6,     FSpecial coverage from Washington
+OL,7,     FDC and London, focusing on
+OL,8,     FPresident Trump's second term.
+OL,9,G2030 The Context USA
 OL,10,     FSpecial coverage from Washington
 OL,11,     FDC and London, focusing on
 OL,12,     FPresident Trump's second term.
-OL,13,G2030 The Context USA
-OL,14,     FSpecial coverage from Washington
-OL,15,     FDC and London, focusing on
-OL,16,     FPresident Trump's second term.
-OL,17,G2100 The Context
+OL,13,G2100 The Context
+OL,14,     FA regular panel of guests discuss
+OL,15,     Fthe biggest international stories
+OL,16,     Fof the day.
+OL,17,G2130 The Context
 OL,18,     FA regular panel of guests discuss
 OL,19,     Fthe biggest international stories
 OL,20,     Fof the day.
+OL,21,G2200 BBC News at Ten
 OL,23,VppppppppppppppppppppppppppppppppppG1/4
 OL,24,ANext Page  BNat TV CClean Feed  FReg TV
 FL,207,200,140,260,0,100
@@ -29,28 +30,28 @@ PN,20602
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 1   F206A1798055357
+OL,0,        ECIMSBWebfax 1   F206A1798057187
 OL,1,V7c#####5Ww;js%7+ j#5wsj 5jjs1
 OL,2,V5!     5W-.*,%-. * %-,*,-.(,%V,,,,,,,,,
 OL,3,Vupppppp5CWednesday
-OL,5,G2130 The Context
-OL,6,     FA regular panel of guests discuss
-OL,7,     Fthe biggest international stories
-OL,8,     Fof the day.
-OL,9,G2200 BBC News at Ten
-OL,10,G2230 AI Decoded
-OL,11,     FAI Decoded looks at the year's
-OL,12,     Fdevelopments in artificial
-OL,13,     Fintelligence.
-OL,14,G2300 BBC World News America
-OL,15,     FThe BBC presents in-depth reports
-OL,16,     Fon the major international and US
-OL,17,     Fnews of the day.
-OL,18,G0000 BBC News
-OL,19,G0030 The Interview: Navi Pillay
-OL,20,     FLucy Hockings speaks to Navi
-OL,21,     FPillay, winner of the 2026 Nobel
-OL,22,     FPeace Prize.
+OL,5,G2230 AI Decoded
+OL,6,     FAI Decoded looks at the year's
+OL,7,     Fdevelopments in artificial
+OL,8,     Fintelligence.
+OL,9,G2300 BBC World News America
+OL,10,     FThe BBC presents in-depth reports
+OL,11,     Fon the major international and US
+OL,12,     Fnews of the day.
+OL,13,G0000 BBC News
+OL,14,G0030 The Interview: Navi Pillay
+OL,15,     FLucy Hockings speaks to Navi
+OL,16,     FPillay, winner of the 2026 Nobel
+OL,17,     FPeace Prize.
+OL,18,G0100 BBC News
+OL,19,G0130 AI Decoded
+OL,20,     FAI Decoded looks at the year's
+OL,21,     Fdevelopments in artificial
+OL,22,     Fintelligence.
 OL,23,VppppppppppppppppppppppppppppppppppG2/4
 OL,24,ANext Page  BNat TV CClean Feed  FReg TV
 FL,207,200,140,260,0,100
@@ -58,25 +59,27 @@ PN,20603
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 1   F206A1798055357
+OL,0,        ECIMSBWebfax 1   F206A1798057187
 OL,1,V7c#####5Ww;js%7+ j#5wsj 5jjs1
 OL,2,V5!     5W-.*,%-. * %-,*,-.(,%V,,,,,,,,,
 OL,3,Vupppppp5CWednesday
-OL,5,G0100 BBC News
-OL,6,G0130 AI Decoded
-OL,7,     FAI Decoded looks at the year's
-OL,8,     Fdevelopments in artificial
-OL,9,     Fintelligence.
-OL,10,G0200 Newsday
-OL,11,     FLive from Singapore, the latest
-OL,12,     Finternational news from the BBC.
-OL,13,G0230 The Climate Question
-OL,14,     FMining lithium and copper is vital
-OL,15,     Ffor clean energy, but could also
-OL,16,     Fhurt the environment.
-OL,17,G0300 Newsday
-OL,18,     FLive from Singapore, the latest
-OL,19,     Finternational news from the BBC.
+OL,5,G0200 Newsday
+OL,6,     FLive from Singapore, the latest
+OL,7,     Finternational news from the BBC.
+OL,8,G0230 The Climate Question
+OL,9,     FMining lithium and copper is vital
+OL,10,     Ffor clean energy, but could also
+OL,11,     Fhurt the environment.
+OL,12,G0300 Newsday
+OL,13,     FLive from Singapore, the latest
+OL,14,     Finternational news from the BBC.
+OL,15,G0330 Elbridge Colby: The Interview
+OL,16,     FSumi Somaskanda speaks with the US
+OL,17,     Funder secretary of defence for
+OL,18,     Fpolicy.
+OL,19,G0400 Newsday
+OL,20,     FLive from Singapore, the latest
+OL,21,     Finternational news from the BBC.
 OL,23,VppppppppppppppppppppppppppppppppppG3/4
 OL,24,ANext Page  BNat TV CClean Feed  FReg TV
 FL,207,200,140,260,0,100
@@ -84,24 +87,17 @@ PN,20604
 SC,0004
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 1   F206A1798055357
+OL,0,        ECIMSBWebfax 1   F206A1798057187
 OL,1,V7c#####5Ww;js%7+ j#5wsj 5jjs1
 OL,2,V5!     5W-.*,%-. * %-,*,-.(,%V,,,,,,,,,
 OL,3,Vupppppp5CWednesday
-OL,5,G0330 Elbridge Colby: The Interview
-OL,6,     FSumi Somaskanda speaks with the US
-OL,7,     Funder secretary of defence for
-OL,8,     Fpolicy.
-OL,9,G0400 Newsday
-OL,10,     FLive from Singapore, the latest
-OL,11,     Finternational news from the BBC.
-OL,12,G0430 Review
-OL,13,     FBBC News looks back at some of the
-OL,14,     Fbiggest stories of the year.
-OL,15,G0500 BBC News
-OL,16,G0530 Review
-OL,17,     FBBC News remembers some of those
-OL,18,     Fwho have left us this year.
+OL,5,G0430 Review
+OL,6,     FBBC News looks back at some of the
+OL,7,     Fbiggest stories of the year.
+OL,8,G0500 BBC News
+OL,9,G0530 Review
+OL,10,     FBBC News remembers some of those
+OL,11,     Fwho have left us this year.
 OL,23,VppppppppppppppppppppppppppppppppppG4/4
 OL,24,ANext Page  BNat TV CClean Feed  FReg TV
 FL,207,200,140,260,0,100
