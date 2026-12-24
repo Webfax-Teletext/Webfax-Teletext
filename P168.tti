@@ -1,29 +1,50 @@
-PN,16800
-SC,0000
+PN,16801
+SC,0001
 CT,20,T
-PS,8008
-OL,0,        ECIMSBWebfax 1   F168A1798044614
-OL,1,Wj5hw1~{4k7juhw1{$
+PS,c008
+OL,0,        ECIMSBWebfax 1   F168A1798091313
+OL,1,Wj5hw1~{4k7juhw1{$             G1/2
 OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
 OL,3,GWest Midlands
 OL,4,
-OL,5,CThis Evening and Tonight:FRemaining
-OL,6,Fdry this evening and into the night
-OL,7,Fwith clearer skies developing at times
-OL,8,Finto the early morning. Staying very
-OL,9,Fmild with brisk southwesterly winds.
+OL,5,CToday:FDry with some sunshine to
+OL,6,Fstart, although quickly clouding over
+OL,7,Fwith patchy rain arriving through the
+OL,8,Fmiddle of the day. This doesn't linger
+OL,9,Flong, leaving drier and brighter
+OL,10,Fspells before the evening. Another
+OL,11,Fbreezy day and exceptionally mild.
+OL,12,
+OL,13,CTonight:FA mostly dry night with
+OL,14,Fisolated clear spells, although some
+OL,15,Fpatchy drizzle possible in western and
+OL,16,Fsouthern areas at times. Remaining
+OL,17,Fsomewhat breezy and very mild.
+OL,23,QppppppppppppppppppppGSource: Met Office
+OL,24,ANext Page  BWeather  CReg News  FReg TV
+FL,169,160,301,260,100,100
+PN,16802
+SC,0002
+CT,20,T
+PS,c008
+OL,0,        ECIMSBWebfax 1   F168A1798091313
+OL,1,Wj5hw1~{4k7juhw1{$             G2/2
+OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
+OL,3,GWest Midlands
+OL,4,
+OL,5,CFriday:FMostly cloudy on Christmas
+OL,6,FDay, although some brighter breaks are
+OL,7,Fpossible at times. Winds ease slightly
+OL,8,Fthrough the day and remaining
+OL,9,Fexceptionally mild.
 OL,10,
-OL,11,CThursday:FA bright and mild start to
-OL,12,FChristmas Eve. Cloudier through the
-OL,13,Fday with a few spots of rain and
-OL,14,Fdrizzle. Windy and very mild by day
-OL,15,Fand by night.
-OL,16,
-OL,17,COutlook for Friday to Sunday:FA bright
-OL,18,Fand mild start to Christmas Eve.
-OL,19,FCloudier through the day with a few
-OL,20,Fspots of rain and drizzle. Windy and
-OL,21,Fvery mild by day and by night.
+OL,11,COutlook for Saturday to Monday:FRain
+OL,12,Fpushes through on Boxing Day, this
+OL,13,Fclearing to leave sunshine and
+OL,14,Foccasional showers by afternoon.
+OL,15,FFurther rain arrives Sunday afternoon
+OL,16,Fbefore turning drier again by Monday.
+OL,17,FBreezy throughout.
 OL,23,QppppppppppppppppppppGSource: Met Office
 OL,24,ANext Page  BWeather  CReg News  FReg TV
 FL,169,160,301,260,100,100

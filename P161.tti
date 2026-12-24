@@ -1,27 +1,46 @@
-PN,16100
-SC,0000
+PN,16101
+SC,0001
 CT,20,T
-PS,8008
-OL,0,        ECIMSBWebfax 1   F161A1798053540
-OL,1,Wj5hw1~{4k7juhw1{$
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1798091313
+OL,1,Wj5hw1~{4k7juhw1{$             G1/2
 OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
 OL,3,GUK weather for today and tomorrow
 OL,4,
-OL,5,CThis Evening and Tonight:FShowers in
-OL,6,Fthe north dying out through the
-OL,7,Fevening, being replaced by a more
-OL,8,Fpersistent band of rain across western
-OL,9,FScotland in the early hours. Dry
-OL,10,Felsewhere with clear spells. Strong
-OL,11,Fwinds ease somewhat overnight,
-OL,12,Falthough remaining breezy for most.
+OL,5,CToday:FA cloudy, windy and
+OL,6,Fexceptionally mild day for many.
+OL,7,FOutbreaks of rain across northern and
+OL,8,Fwestern areas, heaviest and most
+OL,9,Fpersistent over western Scotland.
+OL,10,FDrier further south and east with some
+OL,11,Fbrighter spells. Gales possible around
+OL,12,Fnorthern coasts and hills.
 OL,13,
-OL,14,CThursday:FExceptionally mild and windy
-OL,15,Ffor many, with cloud and rain
-OL,16,Fspreading southeastwards, heaviest in
-OL,17,Fwestern Scotland. Drier and brighter
-OL,18,Ftowards the southeast. Gales possible
-OL,19,Ftowards northern coasts and hills.
+OL,14,CTonight:FStaying exceptionally mild,
+OL,15,Fcloudy and windy for most. Further
+OL,16,Frain across northern and western
+OL,17,Fareas, particularly over hills. Some
+OL,18,Fclearer spells in the east and
+OL,19,Fnorthern Scotland, with showers later.
+OL,23,QppppppppppppppppppppGSource: Met Office
+OL,24,ANext Page  BWeather  CReg News  FReg TV
+FL,162,160,301,260,100,100
+PN,16102
+SC,0002
+CT,20,T
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1798091313
+OL,1,Wj5hw1~{4k7juhw1{$             G2/2
+OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
+OL,3,GUK weather for today and tomorrow
+OL,4,
+OL,5,CFriday:FExceptionally mild,
+OL,6,Fparticularly across England and Wales,
+OL,7,Fwith plenty of cloud and occasional
+OL,8,Fdrizzle. Rain gradually spreading
+OL,9,Fsoutheastwards, becoming heavier
+OL,10,Flater. Brighter spells developing in
+OL,11,Fthe north, with blustery showers.
 OL,23,QppppppppppppppppppppGSource: Met Office
 OL,24,ANext Page  BWeather  CReg News  FReg TV
 FL,162,160,301,260,100,100
