@@ -1,28 +1,45 @@
-PN,16100
-SC,0000
+PN,16101
+SC,0001
 CT,20,T
-PS,8008
-OL,0,        ECIMSBWebfax 1   F161A1798130974
-OL,1,Wj5hw1~{4k7juhw1{$
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1798177761
+OL,1,Wj5hw1~{4k7juhw1{$             G1/2
 OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
 OL,3,GUK weather for today and tomorrow
 OL,4,
-OL,5,CThis Evening and Tonight:FCloudy for
-OL,6,Fmost. Damp at times for western hills,
-OL,7,Fbut more persistent rain will continue
-OL,8,Facross Scotland and the north of
-OL,9,FNorthern Ireland. Remaining breezy, or
-OL,10,Fwindy for Irish Sea coasts and
-OL,11,Fnorthern hills. Exceptionally mild for
-OL,12,Fthe season.
-OL,13,
-OL,14,CFriday:FMostly cloudy again, though
-OL,15,Fwith some sunny breaks further east.
-OL,16,FRainy spells for Northern Ireland and
-OL,17,FScotland. Another breezy day,
-OL,18,Fparticularly along the Irish Sea
-OL,19,Fcoasts, but remaining exceptionally
-OL,20,Fmild.
+OL,5,CToday:FA mostly cloudy and windy
+OL,6,FChristmas Day, with outbreaks of rain
+OL,7,Ftowards the north and west. Some
+OL,8,Fglimmers of sunshine particularly
+OL,9,Facross the east and perhaps later in
+OL,10,Fthe far north. A very mild day away
+OL,11,Ffrom the far north.
+OL,12,
+OL,13,CTonight:FA cloudy, windy and very mild
+OL,14,FChristmas night. Some rain in the
+OL,15,Fnorth and west, becoming heavier and
+OL,16,Fmore persistent later, particularly
+OL,17,Facross Scotland, Northern Ireland and
+OL,18,Fnorthwest England.
+OL,23,QppppppppppppppppppppGSource: Met Office
+OL,24,ANext Page  BWeather  CReg News  FReg TV
+FL,162,160,301,260,100,100
+PN,16102
+SC,0002
+CT,20,T
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1798177761
+OL,1,Wj5hw1~{4k7juhw1{$             G2/2
+OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
+OL,3,GUK weather for today and tomorrow
+OL,4,
+OL,5,CSaturday:FA windy Boxing day, with
+OL,6,Frain gradually spreading
+OL,7,Fsoutheastwards. Turning colder and
+OL,8,Fbrighter behind, but with heavy,
+OL,9,Fblustery showers, bringing possible
+OL,10,Fthunder, hail and hill snow in the
+OL,11,Fnorth.
 OL,23,QppppppppppppppppppppGSource: Met Office
 OL,24,ANext Page  BWeather  CReg News  FReg TV
 FL,162,160,301,260,100,100
