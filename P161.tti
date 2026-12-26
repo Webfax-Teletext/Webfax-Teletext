@@ -1,29 +1,44 @@
-PN,16100
-SC,0000
+PN,16101
+SC,0001
 CT,20,T
-PS,8008
-OL,0,        ECIMSBWebfax 1   F161A1798215536
-OL,1,Wj5hw1~{4k7juhw1{$
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1798262362
+OL,1,Wj5hw1~{4k7juhw1{$             G1/2
 OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
 OL,3,GUK weather for today and tomorrow
 OL,4,
-OL,5,CThis Evening and Tonight:FRemaining
-OL,6,Fmild away from the far north and
-OL,7,Fbreezy, with coastal and hill gales
-OL,8,Fpossible across northwest England and
-OL,9,FWales. Rain in the north turns
-OL,10,Fheavier, more persistent and
-OL,11,Fwidespread across Northern Ireland,
-OL,12,FScotland and northern England after
-OL,13,Fmidnight.
-OL,14,
-OL,15,CSaturday:FRain spreads southeastwards
-OL,16,Finto central areas, with colder,
-OL,17,Fbrighter conditions following, though
-OL,18,Finitially very mild in the south.
-OL,19,FHeavy, blustery showers in the north,
-OL,20,Fperhaps wintry over hills. Widely
-OL,21,Fwindy.
+OL,5,CToday:FHeavy rain across Scotland,
+OL,6,FNorthern Ireland and northwest England
+OL,7,Fspreading south and east through the
+OL,8,Fday. Initially very mild, but turning
+OL,9,Fcolder and showery from the northwest,
+OL,10,Fwith hail, thunder and hill snow
+OL,11,Fpossible in the north. Windy for many.
+OL,12,
+OL,13,CTonight:FRain clearing southern and
+OL,14,Feastern England, leaving clear spells
+OL,15,Fand showers, mainly north and west.
+OL,16,FSome heavy, with hail, thunder and
+OL,17,Fhill snow. Windy, turning colder with
+OL,18,Fnorthern frost.
+OL,23,QppppppppppppppppppppGSource: Met Office
+OL,24,ANext Page  BWeather  CReg News  FReg TV
+FL,162,160,301,260,100,100
+PN,16102
+SC,0002
+CT,20,T
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1798262362
+OL,1,Wj5hw1~{4k7juhw1{$             G2/2
+OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
+OL,3,GUK weather for today and tomorrow
+OL,4,
+OL,5,CSunday:FSunny spells initially, before
+OL,6,Fcloud and rain spread southeastwards,
+OL,7,Fpersistent in the far north. Southern
+OL,8,Fareas staying mostly dry until later.
+OL,9,FWindy further north, with temperatures
+OL,10,Fgenerally mild, especially northwest.
 OL,23,QppppppppppppppppppppGSource: Met Office
 OL,24,ANext Page  BWeather  CReg News  FReg TV
 FL,162,160,301,260,100,100
