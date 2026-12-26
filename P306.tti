@@ -1,8 +1,8 @@
-PN,30600
-SC,0000
+PN,30601
+SC,0001
 CT,3,C
-PS,8008
-OL,0,        ECIMSBWebfax 1   F306A1798296988
+PS,c008
+OL,0,        ECIMSBWebfax 1   F306A1798302451
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,AHeavy rain and strong winds to disrupt
@@ -11,17 +11,31 @@ OL,5,
 OL,6,FHeavy rain spreading south-east across
 OL,7,Fmany parts of the United Kingdom could
 OL,8,Fbring disruption to Boxing Day plans.
-OL,10,FThere will also be some strong winds,
-OL,11,Fespecially around coastal areas along
+OL,10,FThere will be some strong winds,
+OL,11,Fespecially around coastal areas, along
 OL,12,Fwith strong currents and high waves.
-OL,14,FAfter the mildest Christmas Day in over
-OL,15,Fa century, it will turn colder as air
-OL,16,Fstarts to move in from the north.
-OL,18,FA Met Office yellow warning for heavy
-OL,19,Frain in central and south-west Scotland
-OL,20,Fexpired at 14:00 GMT, having predicted
-OL,21,Ftravel disruption and localised
-OL,22,Fflooding.
-OL,23,APub: 26-DecQppppppppppppppppppppppppppp
+OL,14,FFlood warnings and alerts are in place
+OL,15,Facross coastal areas of England and
+OL,16,FScotland on Saturday afternoon, with
+OL,17,Fareas likely to be most affected
+OL,18,Fincluding Hampshire, Brighton, and
+OL,19,Faround Loch Ryan.
+OL,23,APub: 26-DecQppppppppppppppppppppppG1/2
+OL,24,ANext PageB Nat NewsC Nat TVF Clean Feed
+FL,307,300,200,140,0,100
+PN,30602
+SC,0002
+CT,3,C
+PS,c008
+OL,0,        ECIMSBWebfax 1   F306A1798302451
+OL,1,W5j 5Q7kjs15j 5ws
+OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
+OL,3,AHeavy rain and strong winds to disrupt
+OL,4,ABoxing Day plans
+OL,5,
+OL,6,FAfter the mildest Christmas Day in over
+OL,7,Fa century, it will turn colder as air
+OL,8,Fstarts to move in from the north.
+OL,23,APub: 26-DecQppppppppppppppppppppppG2/2
 OL,24,ANext PageB Nat NewsC Nat TVF Clean Feed
 FL,307,300,200,140,0,100
