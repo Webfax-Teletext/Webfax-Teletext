@@ -1,12 +1,57 @@
-PN,46200
-SC,0000
+PN,46201
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 1   F462A1798329632
+PS,c008
+OL,0,        ECIMSBWebfax 1   F462A1798352379
 OL,1,V7c#####5Ww;"k#js1 7kjs15j 5ws
 OL,2,V5!     5W%* * *,$ %**,$-.,%,.V(,,,,,,,,
-OL,3,Vupppppp5CSaturday
-OL,5,G2310 EuroNews
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,3,Vupppppp5CSunday
+OL,5,G0600 EuroNews
+OL,6,G0700 EuroNews
+OL,7,G0800 Current Affairs Round Up
+OL,8,     FNews and Current Affairs
+OL,9,     Fhighlights from the past week.
+OL,10,G0900 Current Affairs Round Up
+OL,11,     FNews and Current Affairs
+OL,12,     Fhighlights from the past week.
+OL,13,G1000 Current Affairs Round Up
+OL,14,     FNews and Current Affairs
+OL,15,     Fhighlights from the past week.
+OL,16,G1100 Current Affairs Round Up
+OL,17,     FNews and Current Affairs
+OL,18,     Fhighlights from the past week.
+OL,19,G1200 Current Affairs Round Up
+OL,20,     FNews and Current Affairs
+OL,21,     Fhighlights from the past week.
+OL,23,VppppppppppppppppppppppppppppppppppG1/2
+OL,24,ANext Page  BNat TV CClean Feed  FReg TV
+FL,463,200,140,260,0,100
+PN,46202
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 1   F462A1798352379
+OL,1,V7c#####5Ww;"k#js1 7kjs15j 5ws
+OL,2,V5!     5W%* * *,$ %**,$-.,%,.V(,,,,,,,,
+OL,3,Vupppppp5CSunday
+OL,5,G1300 Current Affairs Round Up
+OL,6,     FNews and Current Affairs
+OL,7,     Fhighlights from the past week.
+OL,8,G1415 Mass
+OL,9,G1500 Latest News and Weather
+OL,10,G1740 Nuacht RTE
+OL,11,G1750 ISL Weekly Weather
+OL,12,     FThe latest national weather
+OL,13,     Fforecast with Irish Sign Language
+OL,14,     F(ISL).
+OL,15,G1801 RTE News: Six One
+OL,16,G1830 Latest News and Weather
+OL,17,G2030 Nuacht RTE
+OL,18,G2100 RTE News: Nine O'Clock
+OL,19,G2130 Latest News and Weather
+OL,20,G2200 Latest News and Weather
+OL,21,G2300 Nuacht RTE
+OL,22,G2315 EuroNews
+OL,23,VppppppppppppppppppppppppppppppppppG2/2
 OL,24,ANext Page  BNat TV CClean Feed  FReg TV
 FL,463,200,140,260,0,100
