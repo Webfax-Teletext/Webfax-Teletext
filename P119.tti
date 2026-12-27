@@ -2,7 +2,7 @@ PN,11901
 SC,0001
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W|4|h4|||h||4|||h||4|4|
 OL,2,W5j5u3jz%u3jz5ou?C        Teletext
 OL,3,W5j57qjk47!jk5~7}C      on the web
@@ -24,7 +24,7 @@ PN,11902
 SC,0002
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,GUK AND WORLDAfrom BBC News
@@ -35,17 +35,17 @@ OL,8,G
 OL,9,G303FMan charged with murdering woman on
 OL,10,FChristmas DayA27-Dec
 OL,11,G
-OL,12,G304FInvestigation launched after Royal
-OL,13,FNavy warship HMS Glasgow took on water
+OL,12,G304FRail passengers urged not to travel
+OL,13,Fas 'extremely busy' services expected
 OL,14,A27-Dec
 OL,15,G
-OL,16,G305FBoxing Day sales footfall down 11%
-OL,17,Fyear on yearA26-Dec
-OL,18,G
-OL,19,G306F'My younger sister can win PDC
-OL,20,FWorld Championship'A27-Dec
-OL,21,G
-OL,22,F
+OL,16,G305FInvestigation launched after Royal
+OL,17,FNavy warship HMS Glasgow took on water
+OL,18,A27-Dec
+OL,19,G
+OL,20,G306FBoxing Day sales footfall down 11%
+OL,21,Fyear on yearA26-Dec
+OL,22,G
 OL,23,QppppppppppppppppppppppppppppppppppG2/39
 OL,24,AFirst NewsB Reg NewsCNat TVF Clean Feed
 FL,302,301,200,140,0,100
@@ -53,7 +53,7 @@ PN,11903
 SC,0003
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,AEngland faces more water restrictions
@@ -76,7 +76,7 @@ PN,11904
 SC,0004
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,AEngland faces more water restrictions
@@ -100,7 +100,7 @@ PN,11905
 SC,0005
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,AMan charged with murdering woman on
@@ -124,7 +124,7 @@ PN,11906
 SC,0006
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,AMan charged with murdering woman on
@@ -142,24 +142,23 @@ PN,11907
 SC,0007
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
-OL,3,AInvestigation launched after Royal Navy
-OL,4,Awarship HMS Glasgow took on water
+OL,3,ARail passengers urged not to travel as
+OL,4,A'extremely busy' services expected
 OL,5,
-OL,6,FA defence firm has launched an
-OL,7,Finvestigation after the Royal Navy
-OL,8,Fwarship HMS Glasgow took on water.
-OL,10,FThe Scottish Fire and Rescue Service
-OL,11,Fsent two appliances to BAE Systems'
-OL,12,Fsite in Scotstoun, Glasgow, just after
-OL,13,F09:30 on Saturday, after being alerted
-OL,14,Fto "reports of flooding within a ship".
-OL,16,FThe company, which is currently fitting
-OL,17,Fout the vessel, said it had worked
-OL,18,Falongside the fire service and all of
-OL,19,Fthe water had now been pumped out.
+OL,6,FRail passengers have been asked not to
+OL,7,Ftravel in northern England on Sunday
+OL,8,Fwith "severe disruption" expected.
+OL,10,FNational Rail and London North Eastern
+OL,11,FRailway (LNER) have issued advisories
+OL,12,Fwarning of "extremely busy" services in
+OL,13,Fthe region and routes into Scotland.
+OL,15,FThe problems have been caused by a
+OL,16,Fmixture of staffing shortages,
+OL,17,Fengineering works and industrial
+OL,18,Faction.
 OL,23,APub: 27-DecQppppppppppppppppppppppG7/39
 OL,24,ANext PageB Nat NewsC Nat TVF Clean Feed
 FL,305,300,200,140,0,100
@@ -167,15 +166,17 @@ PN,11908
 SC,0008
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
-OL,3,AInvestigation launched after Royal Navy
-OL,4,Awarship HMS Glasgow took on water
+OL,3,ARail passengers urged not to travel as
+OL,4,A'extremely busy' services expected
 OL,5,
-OL,6,FA spokesperson added: "An investigation
-OL,7,Finto the cause of this incident is
-OL,8,Funder way."
+OL,6,FSunday is already a traditionally busy
+OL,7,Fday on the roads and railways with
+OL,8,Ffestive travellers on the move between
+OL,9,Ftheir Christmas and New Year's Eve
+OL,10,Fplans.
 OL,23,APub: 27-DecQppppppppppppppppppppppG8/39
 OL,24,ANext PageB Nat NewsC Nat TVF Clean Feed
 FL,305,300,200,140,0,100
@@ -183,7 +184,7 @@ PN,11909
 SC,0009
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,AScores injured as pro-Netanyahu
@@ -211,7 +212,7 @@ PN,11910
 SC,0010
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,AScores injured as pro-Netanyahu
@@ -230,7 +231,7 @@ PN,11911
 SC,0011
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,AUS ambassador says Cuba's regime is
@@ -254,7 +255,7 @@ PN,11912
 SC,0012
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,AUS ambassador says Cuba's regime is
@@ -278,7 +279,7 @@ PN,11913
 SC,0013
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,AZelensky warns of potential 'massive'
@@ -304,7 +305,7 @@ PN,11914
 SC,0014
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,AZelensky warns of potential 'massive'
@@ -323,7 +324,7 @@ PN,11915
 SC,0015
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q5 7575747575x0w1w1 w17571
 OL,2,W//%*// //%Q-$-%%%-!-%%%" ,%-$ -$%%-% ,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -352,7 +353,7 @@ PN,11916
 SC,0016
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Qws js17kjc15 js57kj#4
 OL,2,W//%*// //%Q,. *,$%**,%-,* %%**,! ,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -381,7 +382,7 @@ PN,11917
 SC,0017
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q555pjsjjj js17kjc15 js57kj#4
 OL,2,W//%*// //%Q--% (.*.. *,$%**,%-,* %%**,!
 OL,3,GMAIN STORIESAfrom BBC News
@@ -410,27 +411,27 @@ PN,11918
 SC,0018
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q7+ js17kjc15 js57kj#4
 OL,2,W//%*// //%Q-. *,$%**,%-,* %%**,! ,$A(W)
 OL,3,GMAIN STORIESAfrom BBC News
-OL,5,G351FTribute to man killed when car hit
-OL,6,FpedestriansA27-Dec
-OL,7,G
-OL,8,G352FSetback for city's overhaul of bin
-OL,9,Fcollection cycleA27-Dec
-OL,10,G
-OL,11,G353FThe sober ravers hitting the
-OL,12,Fdancefloor at breakfastA27-Dec
-OL,13,G
-OL,14,G354FYour photos: Frosty fleeces and
-OL,15,Ffestive snowmenA27-Dec
-OL,16,G
-OL,17,G355FFrom 'raining gold coins' to Blue
-OL,18,FPeter - man relives finding treasure as
-OL,19,Fa boyA27-Dec
-OL,20,G
-OL,21,F
+OL,5,G351FRail passengers urged not to travel
+OL,6,Fas 'extremely busy' services expected
+OL,7,A27-Dec
+OL,8,G
+OL,9,G352FTribute to man killed when car hit
+OL,10,FpedestriansA27-Dec
+OL,11,G
+OL,12,G353FThe sober ravers hitting the
+OL,13,Fdancefloor at breakfastA27-Dec
+OL,14,G
+OL,15,G354FYour photos: Frosty fleeces and
+OL,16,Ffestive snowmenA27-Dec
+OL,17,G
+OL,18,G355FFrom 'raining gold coins' to Blue
+OL,19,FPeter - man relives finding treasure as
+OL,20,Fa boyA27-Dec
+OL,21,G
 OL,22,F
 OL,23,QpppppppppppppppppppppppppppppppppG18/39
 OL,24,ANext PageB Reg NewsC Nat TVF Clean Feed
@@ -439,15 +440,15 @@ PN,11919
 SC,0019
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q7+ js17kjc15 js57kj#4
 OL,2,W//%*// //%Q-. *,$%**,%-,* %%**,! ,$A(E)
 OL,3,GMAIN STORIESAfrom BBC News
 OL,5,G361FWoman heartbroken as 'soulmate'
 OL,6,Fassistance dog diesA27-Dec
 OL,7,G
-OL,8,G362FWoman seriously injured in crash
-OL,9,Fnear country parkA26-Dec
+OL,8,G362FWoman sent #2k in cash to phone
+OL,9,FscammersA27-Dec
 OL,10,G
 OL,11,G363FNew pothole measures in city after
 OL,12,Fcompensation riseA27-Dec
@@ -468,7 +469,7 @@ PN,11920
 SC,0020
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Qws js17kjc15 js57kj#4
 OL,2,W//%*// //%Q-, *,$%**,%-,* %%**,! ,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -482,8 +483,8 @@ OL,11,G
 OL,12,G373FPolice record 69 spiking reports in
 OL,13,Ffive yearsA27-Dec
 OL,14,G
-OL,15,G374FTeen youngest to gain gliding
-OL,16,Finstructor licenceA27-Dec
+OL,15,G374FTrain services disrupted due to
+OL,16,Fcrew shortageA27-Dec
 OL,17,G
 OL,18,G375FCouncil bosses criticise asylum
 OL,19,Fconsultation timingA27-Dec
@@ -497,7 +498,7 @@ PN,11921
 SC,0021
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Quzj#5w;jp%p05 jj#57+
 OL,2,W//%*// //%Q,.*,%%** %  -,** %-. (,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -526,7 +527,7 @@ PN,11922
 SC,0022
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q7kjs1 wsj#57sj  w{j#57i
 OL,2,W//%*// //%Q%**,$ -,* %-.*,$%** %-& (,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -555,7 +556,7 @@ PN,11923
 SC,0023
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q7kj 5j js17kjc15 js57kj#4
 OL,2,W//%*// //%Q%**,-. *,$%**,%-,* %%**,! ,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -584,7 +585,7 @@ PN,11924
 SC,0024
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q7k jjs%wsj  w{j#57i
 OL,2,W//%*// //%Q%* ** %-,*,$%** %-& (,,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -613,7 +614,7 @@ PN,11925
 SC,0025
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Qwsj#%7k"k#j  w{j#57i
 OL,2,W//%*// //%Q,.*,%-. * *,$%** %-& (,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -624,16 +625,16 @@ OL,8,G
 OL,9,G422FMasked robbers force way into house
 OL,10,Fon Boxing DayA27-Dec
 OL,11,G
-OL,12,G423FThe sky's the limit - what can you
-OL,13,Fdo with a school that cost #1?A27-Dec
-OL,14,G
-OL,15,G424FMost tenants lose some of their
-OL,16,Fdeposit - here's how to keep itA27-Dec
-OL,17,G
-OL,18,G425FDetectives probe Christmas Day car
-OL,19,Ffires in GlasgowA26-Dec
-OL,20,G
-OL,21,F
+OL,12,G423FRail passengers urged not to travel
+OL,13,Fas 'extremely busy' services expected
+OL,14,A27-Dec
+OL,15,G
+OL,16,G424FThe sky's the limit - what can you
+OL,17,Fdo with a school that cost #1?A27-Dec
+OL,18,G
+OL,19,G425FMost tenants lose some of their
+OL,20,Fdeposit - here's how to keep itA27-Dec
+OL,21,G
 OL,22,F
 OL,23,QpppppppppppppppppppppppppppppppppG25/39
 OL,24,ANext PageB Reg NewsC Nat TVF Clean Feed
@@ -642,7 +643,7 @@ PN,11926
 SC,0026
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q5j 5w{j  wsjs1
 OL,2,W//%*// //%Q-.,%%**,$-,(,% ,,,,,,,,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -671,7 +672,7 @@ PN,11927
 SC,0027
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q7+jp5w{j#57kjs15  jjs1
 OL,2,W//%*// //%Q-.* %%** %%**,$-, *(,% ,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -700,7 +701,7 @@ PN,11928
 SC,0028
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,W5j 5Q5wsj  ws jkjs j#7kjs57k
 OL,2,W//%*// //%Q%,.*,$-, *.*  * %** %%* (,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -729,7 +730,7 @@ PN,11929
 SC,0029
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,V7c#####5Ww;js%7+ j#57kjs1
 OL,2,V5!     5W-.*,%-. *,%%**,$V,,,,,$ LONDON
 OL,3,Vupppppp5CSunday
@@ -758,7 +759,7 @@ PN,11930
 SC,0030
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,V7c#####5Ww;js%7+ "k#j 5jj#5
 OL,2,V5!     5W-.*,%-.  * *,-.*,%V,,,,,,,,,,,
 OL,3,Vupppppp5CSunday
@@ -785,7 +786,7 @@ PN,11931
 SC,0031
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,V7c#####5W5#7!5j "5
 OL,2,V5!     5W% % )&  %V,,,,,,,,,,,,$FLONDON
 OL,3,Vupppppp5CSunday
@@ -811,7 +812,7 @@ PN,11932
 SC,0032
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,V7c#####5W7+jp5w{j#57kjs15  jp4
 OL,2,V5!     5W-.* %%** %%**,$-,   %V,,,,,,,,
 OL,3,Vupppppp5CSunday
@@ -839,7 +840,7 @@ PN,11933
 SC,0033
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,V7c#####5Wg3
 OL,2,V5!     5W,&V(,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,3,Vupppppp5CSunday
@@ -865,7 +866,7 @@ PN,11934
 SC,0034
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,V7c#####5W#7!w{j  u:jj#57c js557+js1
 OL,2,V5!     5W % %**,$%*** %-. *  %-.(,%V,,,
 OL,3,Vupppppp5CSunday
@@ -890,7 +891,7 @@ PN,11935
 SC,0035
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,V7c#####5Ww;js15j 557kj#4 #7!5j
 OL,2,V5!     5W%**,$-.,%%%**,!  % )&V(,,,,,,,
 OL,3,Vupppppp5CSunday
@@ -917,7 +918,7 @@ PN,11936
 SC,0036
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,V7c#####5Ww;"k#js1 7kj#5ws
 OL,2,V5!     5W%* * *,$ -.* %-,V(,,,,,,,,,,,,
 OL,3,Vupppppp5CSunday
@@ -941,7 +942,7 @@ PN,11937
 SC,0037
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,V7c#####5Ww;"k#js1 s{
 OL,2,V5!     5W%* * *,$ -,V(,,,,,,,,,,,,,,,,,
 OL,3,Vupppppp5CSunday
@@ -966,7 +967,7 @@ PN,11938
 SC,0038
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,V7c#####5W#7!7c jp4
 OL,2,V5!     5W % -.   %V,,,,,,,,,,,,,,,,,,,,
 OL,3,Vupppppp5CSunday
@@ -994,7 +995,7 @@ PN,11939
 SC,0039
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798372179
+OL,0,        ECIMSBWebfax 1   F119A1798372600
 OL,1,V7c#####5W5jj#7k j#57kjs1
 OL,2,V5!     5W)&* %* *,%%**,$V,,,,,,,,,,,,,,
 OL,3,Vupppppp5CSunday
