@@ -1,27 +1,43 @@
-PN,16100
-SC,0000
+PN,16101
+SC,0001
 CT,20,T
-PS,8008
-OL,0,        ECIMSBWebfax 1   F161A1798393746
-OL,1,Wj5hw1~{4k7juhw1{$
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1798433393
+OL,1,Wj5hw1~{4k7juhw1{$             G1/2
 OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
 OL,3,GUK weather for today and tomorrow
 OL,4,
-OL,5,CThis Evening and Tonight:FWindy across
-OL,6,FNorthern Ireland and Scotland this
-OL,7,Fevening, with frequent showers
-OL,8,Fcontinuing overnight. Dry with clear
-OL,9,Fskies in the southeast, while patchy
-OL,10,Fcloud affects Wales and the southwest.
-OL,11,FA milder night in the south, but
-OL,12,Fcolder further north.
-OL,13,
-OL,14,CMonday:FBlustery showers continue
-OL,15,Facross much of the country, but
-OL,16,Fgenerally dry and brighter in the
-OL,17,Fsoutheast. Particuarly windy in the
-OL,18,Fnorth, especially along coasts. A
-OL,19,Fcolder day for many.
+OL,5,CToday:FBreezy in the south but mostly
+OL,6,Fdry with sunny spells. Much windier in
+OL,7,Fthe north with coastal gales, and more
+OL,8,Ffrequent, heavier showers, turning to
+OL,9,Fsnow over the Highlands. Temperatures
+OL,10,Fnear normal but feeling cold in the
+OL,11,Fwind and showers.
+OL,12,
+OL,13,CTonight:FStaying windy in the north,
+OL,14,Fand with occasional showers continuing
+OL,15,Ffor Scotland. Some showers elsewhere,
+OL,16,Fthough less frequent. Feeling cold,
+OL,17,Fwith frost for Scottish glens and
+OL,18,Flocally in southern England.
+OL,23,QppppppppppppppppppppGSource: Met Office
+OL,24,ANext Page  BWeather  CReg News  FReg TV
+FL,162,160,301,260,100,100
+PN,16102
+SC,0002
+CT,20,T
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1798433393
+OL,1,Wj5hw1~{4k7juhw1{$             G2/2
+OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
+OL,3,GUK weather for today and tomorrow
+OL,4,
+OL,5,CTuesday:FSunny spells and windy, with
+OL,6,Frain and showers for most. Showers
+OL,7,Fmost frequent in the north, bringing
+OL,8,Fsome hill snow, but heavy rain will
+OL,9,Fdevelop for central areas later.
 OL,23,QppppppppppppppppppppGSource: Met Office
 OL,24,ANext Page  BWeather  CReg News  FReg TV
 FL,162,160,301,260,100,100
