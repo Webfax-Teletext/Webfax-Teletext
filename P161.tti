@@ -1,27 +1,44 @@
-PN,16100
-SC,0000
+PN,16101
+SC,0001
 CT,20,T
-PS,8008
-OL,0,        ECIMSBWebfax 1   F161A1798588349
-OL,1,Wj5hw1~{4k7juhw1{$
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1798611771
+OL,1,Wj5hw1~{4k7juhw1{$             G1/2
 OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
 OL,3,GUK weather for today and tomorrow
 OL,4,
-OL,5,CThis Evening and Tonight:FA band of
-OL,6,Fheavy rain and strong winds moves
-OL,7,Facross England and Wales overnight,
-OL,8,Fclearing the southeast in the early
-OL,9,Fhours. Clearer spells and blustery
-OL,10,Fshowers follow, heavy and locally
-OL,11,Fthundery in the northwest, with snow
-OL,12,Fover northern hills.
+OL,5,CToday:FFeeling cold with sunny spells
+OL,6,Fand blustery showers, heaviest in the
+OL,7,Fnorth and west. Snow is likely for
+OL,8,Fnorthern hills, reaching lower levels
+OL,9,Fin Scotland. South eastern areas
+OL,10,Fseeing the most dry and bright
+OL,11,Fconditions. Blustery, especially near
+OL,12,Fcoasts.
 OL,13,
-OL,14,CWednesday:FFeeling colder with sunny
-OL,15,Fspells and blustery showers, heaviest
-OL,16,Fin the north and west. Snow is
-OL,17,Fpossible for northern hills, reaching
-OL,18,Flower levels in Scotland. Blustery,
-OL,19,Fespecially near coasts.
+OL,14,CTonight:FWinds easing in the north
+OL,15,Fovernight, though remaining blustery
+OL,16,Felsewhere. Showers continuing with
+OL,17,Fhill snow, especially in the north.
+OL,18,FFrost and ice, again especially in the
+OL,19,Fnorth.
+OL,23,QppppppppppppppppppppGSource: Met Office
+OL,24,ANext Page  BWeather  CReg News  FReg TV
+FL,162,160,301,260,100,100
+PN,16102
+SC,0002
+CT,20,T
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1798611771
+OL,1,Wj5hw1~{4k7juhw1{$             G2/2
+OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
+OL,3,GUK weather for today and tomorrow
+OL,4,
+OL,5,CThursday:FCold with blustery showers
+OL,6,Fin the west, falling as snow over high
+OL,7,Fground. Wind easing in the north, but
+OL,8,Fremaining strong elsewhere with
+OL,9,Fcoastal gales likely in the west.
 OL,23,QppppppppppppppppppppGSource: Met Office
 OL,24,ANext Page  BWeather  CReg News  FReg TV
 FL,162,160,301,260,100,100
