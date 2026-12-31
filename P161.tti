@@ -1,27 +1,44 @@
-PN,16100
-SC,0000
+PN,16101
+SC,0001
 CT,20,T
-PS,8008
-OL,0,        ECIMSBWebfax 1   F161A1798662186
-OL,1,Wj5hw1~{4k7juhw1{$
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1798698238
+OL,1,Wj5hw1~{4k7juhw1{$             G1/2
 OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
 OL,3,GUK weather for today and tomorrow
 OL,4,
-OL,5,CThis Evening and Tonight:FBlustery
-OL,6,Fshowers continue overnight, heavy and
-OL,7,Fwintry across the north with snow over
-OL,8,Fhills and locally to lower levels.
-OL,9,FDrier with clear spells in the
-OL,10,Fsoutheast and patchy frost. A risk of
-OL,11,Fice in Scotland with a warning in
-OL,12,Feffect.
-OL,13,
-OL,14,CThursday:FSunny spells and blustery
-OL,15,Fshowers, heaviest in the north with
-OL,16,Fsome snow, hail and thunder. Drier and
-OL,17,Fbrighter in the southeast. Feeling
-OL,18,Fcold in the northerly breeze,
-OL,19,Fespecially towards coasts.
+OL,5,CToday:FSunny spells inbetween blustery
+OL,6,Fshowers, these most frequent in the
+OL,7,Fnorth and west where hill snow, hail
+OL,8,Fand thunder are possible. Feeling cold
+OL,9,Fwith brisk northwesterly winds, more
+OL,10,Fso along northern and western coasts,
+OL,11,Fwith gales in places.
+OL,12,
+OL,13,CTonight:FBlustery showers perisist for
+OL,14,Fmany, remaining wintry over northern
+OL,15,Fhills. Clear spells allow for frost
+OL,16,Fand icy patches. Rain, snow and strong
+OL,17,Fwinds arrive in the southwest before
+OL,18,Fmorning.
+OL,23,QppppppppppppppppppppGSource: Met Office
+OL,24,ANext Page  BWeather  CReg News  FReg TV
+FL,162,160,301,260,100,100
+PN,16102
+SC,0002
+CT,20,T
+PS,c008
+OL,0,        ECIMSBWebfax 1   F161A1798698238
+OL,1,Wj5hw1~{4k7juhw1{$             G2/2
+OL,2,W+.-'"-$/*%*%*%/"-$/*%Q,,,,,,,,,,,,,,,,,
+OL,3,GUK weather for today and tomorrow
+OL,4,
+OL,5,CFriday:FAn unsettled day across the
+OL,6,Fsouth, with persistent rain, hill snow
+OL,7,Fand strong winds, gale force at times
+OL,8,Fin the southwest and along southern
+OL,9,Fcoasts. Elsewhere, brighter with
+OL,10,Fshowers.
 OL,23,QppppppppppppppppppppGSource: Met Office
 OL,24,ANext Page  BWeather  CReg News  FReg TV
 FL,162,160,301,260,100,100
