@@ -2,7 +2,7 @@ PN,11901
 SC,0001
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W|4|h4|||h||4|||h||4|4|
 OL,2,W5j5u3jz%u3jz5ou?C        Teletext
 OL,3,W5j57qjk47!jk5~7}C      on the web
@@ -24,7 +24,7 @@ PN,11902
 SC,0002
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,GUK AND WORLDAfrom BBC News
@@ -32,19 +32,19 @@ OL,5,G302FFinal parts of the world celebrate
 OL,6,Fnew year after spectacular London
 OL,7,Ffireworks welcome 2027A01-Jan
 OL,8,G
-OL,9,G303FEnergy bills rise for millions as
-OL,10,Fhigher prices kick inA01-Jan
+OL,9,G303FStorm Eric brings snow and strong
+OL,10,Fwind warnings for parts of UKA01-Jan
 OL,11,G
-OL,12,G304FStorm Eric brings New Year's Day
-OL,13,Fsnow and wind warnings for parts of UK
-OL,14,A31-Dec
-OL,15,G
-OL,16,G305FLifelong smoking ban for under-18s
-OL,17,Fstarts in UKA01-Jan
-OL,18,G
-OL,19,G306FTwo arrested after man dies in
-OL,20,FSlough triple stabbingA01-Jan
-OL,21,G
+OL,12,G304FEnergy bills rise for millions as
+OL,13,Fprice cap jumps by 26%A01-Jan
+OL,14,G
+OL,15,G305FLifelong smoking ban for under-18s
+OL,16,Fstarts in UKA01-Jan
+OL,17,G
+OL,18,G306FTwo arrested after man dies in
+OL,19,FSlough triple stabbingA01-Jan
+OL,20,G
+OL,21,F
 OL,22,F
 OL,23,QppppppppppppppppppppppppppppppppppG2/38
 OL,24,AFirst NewsB Reg NewsCNat TVF Clean Feed
@@ -53,7 +53,7 @@ PN,11903
 SC,0003
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,AFinal parts of the world celebrate new
@@ -78,11 +78,57 @@ PN,11904
 SC,0004
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
-OL,3,AEnergy bills rise for millions as
-OL,4,Ahigher prices kick in
+OL,3,AStorm Eric brings snow and strong wind
+OL,4,Awarnings for parts of UK
+OL,5,
+OL,6,FYellow warnings for snow, ice and
+OL,7,Fstrong winds are in place for parts of
+OL,8,Fthe UK, bringing possible disruption to
+OL,9,FNew Year's Day travel plans.
+OL,11,FThe Met Office has said there may be
+OL,12,Fhazardous conditions on roads, and the
+OL,13,FRAC has urged drivers to consider
+OL,14,Fwhether their journeys are necessary
+OL,15,Fbefore setting off.
+OL,17,FThere has been snowfall over higher
+OL,18,Fground in parts of the west of England,
+OL,19,Fincluding in Herefordshire, and south
+OL,20,FWales, where minor disruption has been
+OL,21,Freported on roads.
+OL,23,APub: 01-JanQppppppppppppppppppppppG4/38
+OL,24,ANext PageB Nat NewsC Nat TVF Clean Feed
+FL,304,300,200,140,0,100
+PN,11905
+SC,0005
+CT,25,T
+PS,c000
+OL,0,        ECIMSBWebfax 1   F119A1798799345
+OL,1,W5j 5Q7kjs15j 5ws
+OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
+OL,3,AStorm Eric brings snow and strong wind
+OL,4,Awarnings for parts of UK
+OL,5,
+OL,6,FAmber and yellow cold health alerts are
+OL,7,Falso in force across England over the
+OL,8,Fweekend. The UK Health Security Agency
+OL,9,F(UKHSA) has warned of increased health
+OL,10,Frisks for older people and those with
+OL,11,Fexisting medical conditions.
+OL,23,APub: 01-JanQppppppppppppppppppppppG5/38
+OL,24,ANext PageB Nat NewsC Nat TVF Clean Feed
+FL,304,300,200,140,0,100
+PN,11906
+SC,0006
+CT,25,T
+PS,c000
+OL,0,        ECIMSBWebfax 1   F119A1798799345
+OL,1,W5j 5Q7kjs15j 5ws
+OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
+OL,3,AEnergy bills rise for millions as price
+OL,4,Acap jumps by 26%
 OL,5,
 OL,6,FHigher energy bills have kicked in for
 OL,7,Fmillions of households with charities
@@ -98,77 +144,32 @@ OL,18,Ftemperatures dip, reflect the higher
 OL,19,Fprice of wholesale gas, caused
 OL,20,Fprimarily by the impact of the Iran
 OL,21,Fwar.
-OL,23,APub: 01-JanQppppppppppppppppppppppG4/38
-OL,24,ANext PageB Nat NewsC Nat TVF Clean Feed
-FL,304,300,200,140,0,100
-PN,11905
-SC,0005
-CT,25,T
-PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
-OL,1,W5j 5Q7kjs15j 5ws
-OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
-OL,3,AEnergy bills rise for millions as
-OL,4,Ahigher prices kick in
-OL,5,
-OL,6,FThe government will start making
-OL,7,Fone-off #100 payments to more than 20
-OL,8,Fmillion households from Monday but
-OL,9,Fcharities say debt and illness could
-OL,10,Frise.
-OL,23,APub: 01-JanQppppppppppppppppppppppG5/38
-OL,24,ANext PageB Nat NewsC Nat TVF Clean Feed
-FL,304,300,200,140,0,100
-PN,11906
-SC,0006
-CT,25,T
-PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
-OL,1,W5j 5Q7kjs15j 5ws
-OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
-OL,3,AStorm Eric brings New Year's Day snow
-OL,4,Aand wind warnings for parts of UK
-OL,5,
-OL,6,FCold and potentially disruptive weather
-OL,7,Facross parts of the UK has marked the
-OL,8,Fstart of 2027, with snow, ice and
-OL,9,Fsevere gales threatening New Year's Day
-OL,10,Ftravel plans.
-OL,12,FThe Met Office has issued various
-OL,13,Fwarnings, including for hazardous
-OL,14,Fconditions and possible travel delays.
-OL,16,FAmber and yellow cold health alerts are
-OL,17,Fin force across the whole of England
-OL,18,Fthroughout the weekend. The UK Health
-OL,19,FSecurity Agency (UKHSA) has warned of
-OL,20,Fincreased health risks for older people
-OL,21,Fand those with existing medical
-OL,22,Fconditions.
-OL,23,APub: 31-DecQppppppppppppppppppppppG6/38
+OL,23,APub: 01-JanQppppppppppppppppppppppG6/38
 OL,24,ANext PageB Nat NewsC Nat TVF Clean Feed
 FL,305,300,200,140,0,100
 PN,11907
 SC,0007
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
-OL,3,AStorm Eric brings New Year's Day snow
-OL,4,Aand wind warnings for parts of UK
+OL,3,AEnergy bills rise for millions as price
+OL,4,Acap jumps by 26%
 OL,5,
-OL,6,FThe more serious amber alert covers the
-OL,7,Fwhole of northern England, while the
-OL,8,Fyellow alerts affect the rest of the
-OL,9,Fcountry.
-OL,23,APub: 31-DecQppppppppppppppppppppppG7/38
+OL,6,FThe government will start making
+OL,7,Fone-off #100 payments to more than 20
+OL,8,Fmillion households from Monday but
+OL,9,Fcharities say debt and illness could
+OL,10,Frise.
+OL,23,APub: 01-JanQppppppppppppppppppppppG7/38
 OL,24,ANext PageB Nat NewsC Nat TVF Clean Feed
 FL,305,300,200,140,0,100
 PN,11908
 SC,0008
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,A'Nothing imminent' planned against
@@ -195,7 +196,7 @@ PN,11909
 SC,0009
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,A'Nothing imminent' planned against
@@ -215,7 +216,7 @@ PN,11910
 SC,0010
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,ATrump raises US auto tariffs on Canada
@@ -239,7 +240,7 @@ PN,11911
 SC,0011
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,ATrump raises US auto tariffs on Canada
@@ -257,7 +258,7 @@ PN,11912
 SC,0012
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,ATornado hits LA as powerful storm
@@ -283,7 +284,7 @@ PN,11913
 SC,0013
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Q7kjs15j 5ws
 OL,2,W//%*// //%Q%**,$-.,%,. (,,,,,,,,,,,,,,,
 OL,3,ATornado hits LA as powerful storm
@@ -300,7 +301,7 @@ PN,11914
 SC,0014
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Q5 7575747575x0w1w1 w17571
 OL,2,W//%*// //%Q-$-%%%-!-%%%" ,%-$ -$%%-% ,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -329,7 +330,7 @@ PN,11915
 SC,0015
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Qws js17kjc15 js57kj#4
 OL,2,W//%*// //%Q,. *,$%**,%-,* %%**,! ,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -348,8 +349,8 @@ OL,16,G
 OL,17,G335FDrone turns M3 embankments into
 OL,18,F'wildflower meadow'A01-Jan
 OL,19,G
-OL,20,G336FAppeal after woman dies following
-OL,21,FcrashA31-Dec
+OL,20,G336FFestive tractor run cheered on
+OL,21,Fthrough the forestA01-Jan
 OL,22,G
 OL,23,QpppppppppppppppppppppppppppppppppG15/38
 OL,24,ANext PageB Reg NewsC Nat TVF Clean Feed
@@ -358,7 +359,7 @@ PN,11916
 SC,0016
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Q555pjsjjj js17kjc15 js57kj#4
 OL,2,W//%*// //%Q--% (.*.. *,$%**,%-,* %%**,!
 OL,3,GMAIN STORIESAfrom BBC News
@@ -387,7 +388,7 @@ PN,11917
 SC,0017
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Q7+ js17kjc15 js57kj#4
 OL,2,W//%*// //%Q-. *,$%**,%-,* %%**,! ,$A(W)
 OL,3,GMAIN STORIESAfrom BBC News
@@ -416,7 +417,7 @@ PN,11918
 SC,0018
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Q7+ js17kjc15 js57kj#4
 OL,2,W//%*// //%Q-. *,$%**,%-,* %%**,! ,$A(E)
 OL,3,GMAIN STORIESAfrom BBC News
@@ -445,7 +446,7 @@ PN,11919
 SC,0019
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Qws js17kjc15 js57kj#4
 OL,2,W//%*// //%Q-, *,$%**,%-,* %%**,! ,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -474,7 +475,7 @@ PN,11920
 SC,0020
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Quzj#5w;jp%p05 jj#57+
 OL,2,W//%*// //%Q,.*,%%** %  -,** %-. (,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -485,11 +486,11 @@ OL,8,G382FAfter almost a decade of
 OL,9,Fdevolution, is a watershed moment
 OL,10,Fapproaching for mayors?A01-Jan
 OL,11,G
-OL,12,G383FSober morning raves and book clubs
-OL,13,Ffor the groups ditching alcoholA01-Jan
+OL,12,G383FLee Rigby killer accused of prison
+OL,13,Fofficer attackA01-Jan
 OL,14,G
-OL,15,G384FHull's cultural revolution, 10
-OL,16,Fyears onA01-Jan
+OL,15,G384FSober morning raves and book clubs
+OL,16,Ffor the groups ditching alcoholA01-Jan
 OL,17,G
 OL,18,G385FHow the Bailgate Papestry 'moved
 OL,19,Fpeople to tears'A01-Jan
@@ -503,7 +504,7 @@ PN,11921
 SC,0021
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Q7kjs1 wsj#57sj  w{j#57i
 OL,2,W//%*// //%Q%**,$ -,* %-.*,$%** %-& (,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -532,7 +533,7 @@ PN,11922
 SC,0022
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Q7kj 5j js17kjc15 js57kj#4
 OL,2,W//%*// //%Q%**,-. *,$%**,%-,* %%**,! ,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -561,7 +562,7 @@ PN,11923
 SC,0023
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Q7k jjs%wsj  w{j#57i
 OL,2,W//%*// //%Q%* ** %-,*,$%** %-& (,,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -590,7 +591,7 @@ PN,11924
 SC,0024
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Qwsj#%7k"k#j  w{j#57i
 OL,2,W//%*// //%Q,.*,%-. * *,$%** %-& (,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -619,7 +620,7 @@ PN,11925
 SC,0025
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Q5j 5w{j  wsjs1
 OL,2,W//%*// //%Q-.,%%**,$-,(,% ,,,,,,,,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -648,7 +649,7 @@ PN,11926
 SC,0026
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Q7+jp5w{j#57kjs15  jjs1
 OL,2,W//%*// //%Q-.* %%** %%**,$-, *(,% ,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -677,7 +678,7 @@ PN,11927
 SC,0027
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,W5j 5Q5wsj  ws jkjs j#7kjs57k
 OL,2,W//%*// //%Q%,.*,$-, *.*  * %** %%* (,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -706,7 +707,7 @@ PN,11928
 SC,0028
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,V7c#####5Ww;js%7+ j#57kjs1
 OL,2,V5!     5W-.*,%-. *,%%**,$V,,,,,$ LONDON
 OL,3,Vupppppp5CFriday
@@ -735,7 +736,7 @@ PN,11929
 SC,0029
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,V7c#####5Ww;js%7+ "k#j 5jj#5
 OL,2,V5!     5W-.*,%-.  * *,-.*,%V,,,,,,,,,,,
 OL,3,Vupppppp5CFriday
@@ -763,7 +764,7 @@ PN,11930
 SC,0030
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,V7c#####5W5#7!5j "5
 OL,2,V5!     5W% % )&  %V,,,,,,,,,,,,$FLONDON
 OL,3,Vupppppp5CFriday
@@ -792,7 +793,7 @@ PN,11931
 SC,0031
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,V7c#####5W7+jp5w{j#57kjs15  jp4
 OL,2,V5!     5W-.* %%** %%**,$-,   %V,,,,,,,,
 OL,3,Vupppppp5CFriday
@@ -818,7 +819,7 @@ PN,11932
 SC,0032
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,V7c#####5Wg3
 OL,2,V5!     5W,&V(,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,3,Vupppppp5CFriday
@@ -844,7 +845,7 @@ PN,11933
 SC,0033
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,V7c#####5W#7!w{j  u:jj#57c js557+js1
 OL,2,V5!     5W % %**,$%*** %-. *  %-.(,%V,,,
 OL,3,Vupppppp5CFriday
@@ -869,7 +870,7 @@ PN,11934
 SC,0034
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,V7c#####5Ww;js15j 557kj#4 #7!5j
 OL,2,V5!     5W%**,$-.,%%%**,!  % )&V(,,,,,,,
 OL,3,Vupppppp5CFriday
@@ -894,7 +895,7 @@ PN,11935
 SC,0035
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,V7c#####5Ww;"k#js1 7kj#5ws
 OL,2,V5!     5W%* * *,$ -.* %-,V(,,,,,,,,,,,,
 OL,3,Vupppppp5CFriday
@@ -920,7 +921,7 @@ PN,11936
 SC,0036
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,V7c#####5Ww;"k#js1 s{
 OL,2,V5!     5W%* * *,$ -,V(,,,,,,,,,,,,,,,,,
 OL,3,Vupppppp5CFriday
@@ -947,7 +948,7 @@ PN,11937
 SC,0037
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,V7c#####5W#7!7c jp4
 OL,2,V5!     5W % -.   %V,,,,,,,,,,,,,,,,,,,,
 OL,3,Vupppppp5CFriday
@@ -973,7 +974,7 @@ PN,11938
 SC,0038
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 1   F119A1798799006
+OL,0,        ECIMSBWebfax 1   F119A1798799345
 OL,1,V7c#####5W5jj#7k j#57kjs1
 OL,2,V5!     5W)&* %* *,%%**,$V,,,,,,,,,,,,,,
 OL,3,Vupppppp5CFriday
